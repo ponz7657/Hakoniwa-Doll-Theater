@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17151c">
+  <title>箱庭譜面工房</title>
+  <link rel="stylesheet" href="styles.css?v=20261215y">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"></head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand" id="brand-home" style="cursor:pointer"><div class="brand-mark">◇</div><div><strong>箱庭譜面工房</strong><small>CHART STUDIO</small></div></div>
+      <div class="project-title"><span class="eyebrow">NOW EDITING</span><strong id="top-title">無題の譜面</strong><span id="save-state" class="save-state">保存済み</span></div>
+      <div class="top-actions">
+        <button class="button quiet" id="undo-btn" title="元に戻す (Ctrl+Z)">↶</button><button class="button quiet" id="redo-btn" title="やり直す (Ctrl+Y)">↷</button>
+        <button class="button quiet" id="calibration-open">♪ 音ズレ</button><button class="button quiet" id="shortcuts-open">ショートカット</button>
+        <button class="button quiet" id="import-json">JSONを開く</button><button class="button primary" id="export-json">JSONを書き出す</button>
+        <input id="json-file" type="file" accept=".json,application/json,text/plain" class="visually-hidden-file">
+      </div>
+    </header>
+    <nav class="mobile-bar" aria-label="スマホ用操作">
+      <button class="button primary" id="mobile-play">▶ テストプレイ</button>
+      <button class="button" id="mobile-auto">オート</button>
+      <button class="button" id="mobile-import">JSONを開く</button>
+      <button class="button" id="mobile-export">書き出す</button>
+      <button class="button" id="mobile-calibration">音ズレ</button>
+      <button class="button" id="mobile-shortcuts">ショートカット</button><button class="button" id="mobile-perspective">奥行き ON</button>
+    </nav>
+    <main class="workspace">
+      <aside class="sidebar left-panel">
+        <section class="panel-section">
+          <div class="section-head"><h2>楽曲</h2><span class="mini-tag">PROJECT</span></div>
+          <div class="cover-pick" id="cover-pick" tabindex="0"><img id="cover-preview" alt="ジャケット"><div class="cover-placeholder"><span>＋</span><small>ジャケットを追加</small></div><input id="cover-file" type="file" accept="image/*,.png,.jpg,.jpeg,.webp" class="visually-hidden-file"></div>
+          <label class="field">曲名<input id="meta-title" value="無題の譜面" maxlength="80"></label>
+          <label class="field">作者<input id="meta-artist" value="" placeholder="アーティスト名" maxlength="80"></label><label class="field">難易度<select id="meta-difficulty"><option>EASY</option><option selected>NORMAL</option><option>HARD</option><option>EXPERT</option><option>MASTER</option><option>NIGHTMARE</option></select></label><label class="field">譜面作者<input id="meta-chart-author" value="" placeholder="譜面作者名" maxlength="80"></label><label class="field">レベル<select id="meta-level"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option></select></label>
+          <div class="field file-field">音声ファイル<div class="file-picker"><span id="audio-name">音声を読み込む</span><button class="icon-button" id="audio-pick" type="button">選択</button></div><input id="audio-file" type="file" accept=".mp3,.wav,.ogg,.m4a,.aac,.flac,audio/mpeg,audio/wav,audio/ogg,audio/mp4,audio/*" class="visually-hidden-file"></div>
+          <div class="audio-info" id="audio-info">WAV / MP3 / OGG / M4A</div>
+        </section>
+        <section class="panel-section">
+          <div class="section-head"><h2>譜面設定</h2><span class="mini-tag">TIMING</span></div>
+          <div class="two-fields"><label class="field">BPM<input id="initial-bpm" type="number" min="20" max="400" step="0.1" value="120"></label><label class="field">拍子<input id="initial-meter" value="4/4" inputmode="numeric"></label></div>
+          <div class="field-note">カーソル位置に変更マーカーを追加</div>
+          <div class="event-buttons"><button class="small-button" id="add-tempo">＋ BPM / 変動</button><button class="small-button" id="add-meter">＋ 拍子</button><button class="small-button" id="add-speed">＋ 譜面速度</button></div>
+          <div id="event-list" class="event-list"></div>
+        </section>
+        <section class="panel-section compact-section">
+          <div class="section-head"><h2>スキルノーツ</h2><span id="skill-count" class="count-pill">0 / 6</span></div>
+          <div id="skill-warning" class="hint-box">譜面に6個配置すると本編形式になります。</div>
+        </section>
+        <section class="panel-section compact-section">
+          <div class="section-head"><h2>検証</h2><span class="mini-tag">CHECK</span></div><div id="validation-list" class="validation-list"></div>
+        </section>
+      </aside>
+      <section class="editor-area">
+        <div class="toolstrip">
+          <div class="tool-group note-tools" role="group" aria-label="ノーツツール">
+            <button class="tool-button" data-tool="select" title="範囲選択">▭<span>選択</span></button><button class="tool-button active" data-tool="tap" title="タップ">●<span>タップ</span></button>
+            <button class="tool-button" data-tool="long" title="ロング">▰<span>ロング</span></button>
+            <button class="tool-button" data-tool="wide" title="ワイド">▰<span>ワイド</span></button>
+            <button class="tool-button" data-tool="offbeat" title="オフビート">◉<span>裏拍</span></button>
+            <button class="tool-button" data-tool="waltz" title="ワルツ">Ⅲ<span>ワルツ</span></button>
+            <button class="tool-button" data-tool="skill" title="スキル">✦<span>スキル</span></button><button class="tool-button" data-tool="wide-waltz" title="ワイドワルツ">Ⅲ<span>ワイドワルツ</span></button><button class="tool-button" data-tool="wide-long" title="ワイドロング">▰<span>ワイドロング</span></button>
+          </div>
+          <div class="tool-divider"></div>
+          <label class="select-label">スナップ<select id="snap-select"><option value="0.125">1/32</option><option value="0.1666666667">1/24</option><option value="0.25">1/16</option><option value="0.3333333333">三連</option><option value="0.5">1/8</option><option value="1" selected>1/4</option><option value="2">1/2</option><option value="4">1小節</option></select></label>
+          <label class="select-label">表示<select id="zoom-select"><option value="28">50%</option><option value="42" selected>75%</option><option value="56">100%</option><option value="84">150%</option></select></label>
+          <div class="tool-spacer"></div>
+          <button class="small-button" id="copy-btn" title="選択範囲をコピー">コピー</button><button class="small-button" id="paste-btn" title="カーソル位置に貼り付け">貼り付け</button><button class="small-button danger-quiet" id="delete-btn">削除</button>
+        </div>
+        <div class="timeline-wrap" id="timeline-wrap"><canvas id="timeline" aria-label="6レーン譜面タイムライン"></canvas></div>
+        <div class="timeline-legend"><span><i class="dot" style="background:#2f7bff"></i>タップ</span><span><i class="dot" style="background:#ff2e88"></i>ロング</span><span><i class="dot" style="background:#35e6ff"></i>ワイド</span><span><i class="dot" style="background:#bd8cff"></i>オフビート</span><span><i class="dot" style="background:#00b35c"></i>ワルツ</span><span><i class="dot" style="background:#ffe46c"></i>スキル</span><span><i class="dot" style="background:#9dff2e"></i>ワイドワルツ</span><span><i class="dot" style="background:#ff9ec7"></i>ワイドロング</span><span class="legend-help">クリックで配置 · ドラッグで移動 · 右クリックで削除</span></div>
+        <div class="transport">
+          <div class="transport-buttons"><button class="transport-btn" id="to-start" title="先頭へ">|◀</button><button class="transport-btn play-btn" id="edit-play" title="再生 / 停止">▶</button><button class="transport-btn" id="loop-toggle" title="ループ再生">↻</button><button class="transport-btn" id="set-loop-in" title="ループ開始位置">A</button><button class="transport-btn" id="set-loop-out" title="ループ終了位置">B</button></div>
+          <div class="transport-time"><strong id="time-display">00:00.000</strong><span id="beat-display">1小節 1拍 · 0.000拍</span></div>
+          <div class="transport-track"><input id="seek-slider" type="range" min="0" max="60" step="0.001" value="0"><div class="loop-caption" id="loop-caption">ループ範囲：未設定</div></div>
+          <div class="transport-shortcuts"><kbd>Space</kbd> 再生　<kbd>Ctrl Z</kbd> 元に戻す</div>
+        </div>
+        <audio id="music-audio" preload="metadata"></audio>
+      </section>
+      <aside class="sidebar right-panel">
+        <section class="panel-section inspector-section"><div class="section-head"><h2>インスペクター</h2><span class="mini-tag">EDIT</span></div><div id="inspector-content" class="inspector-content"><div class="empty-selection"><span>✧</span><p>ノーツを選ぶと<br>詳細を編集できます</p></div></div></section>
+        <section class="panel-section">
+          <div class="section-head"><h2>テストプレイ</h2><span class="mini-tag">PREVIEW</span></div>
+          <label class="field">全体ノーツ速度 <span class="inline-value" id="global-speed-value">0 · 1.00×</span><input id="global-speed" type="range" min="-40" max="40" step="1" value="0"></label>
+          <label class="check-row"><input id="autoplay-pref" type="checkbox"> オートで開始</label><label class="check-row"><input id="perspective-toggle" type="checkbox" checked> 奥行き表示（遠くまで見える）</label>
+          <div class="preview-buttons"><button id="play-from-start" class="button quiet full-button">最初から</button><button id="play-from-cursor" class="button quiet full-button">カーソルから</button></div>
+          <div class="preview-buttons"><button id="test-play" class="button primary full-button">▶ プレイ</button><button id="test-auto" class="button auto-button full-button">✦ オート</button></div>
+          <div class="loop-test-row"><button class="small-button" id="test-loop">範囲をループ</button><span id="loop-ready">A / B を設定</span></div>
+        </section>
+        <section class="panel-section settings-section">
+          <div class="section-head"><h2>プレイ設定</h2><span class="mini-tag">DEVICE</span></div>
+          <label class="field">音声オフセット <span class="inline-value"><span id="offset-value">0</span> ms</span><input id="audio-offset" type="range" min="-500" max="500" step="1" value="0"></label>
+          <p class="setting-caption">＋は音声を遅らせ、−は音声を早めます。</p>
+          <div class="settings-foot"><span>判定幅 · PERFECT ±41.7 ms</span><span>DFGHJK / タッチ</span></div>
+        </section>
+      </aside>
+    </main>
+  </div>
+  <div class="modal-backdrop hidden" id="event-modal"><div class="modal-card"><div class="modal-header"><div><span class="eyebrow" id="event-eyebrow">TIMING EVENT</span><h2 id="event-title">イベント追加</h2></div><button class="icon-button" data-close="event-modal">×</button></div><div id="event-modal-body" class="modal-body"></div><div class="modal-actions"><button class="button quiet" data-close="event-modal">キャンセル</button><button class="button primary" id="event-save">追加</button></div></div></div>
+  <div class="modal-backdrop hidden" id="calibration-modal"><div class="modal-card calibration-card"><div class="modal-header"><div><span class="eyebrow">AUDIO CALIBRATION</span><h2>音ズレチェッカー</h2></div><button class="icon-button" data-close="calibration-modal">×</button></div><p class="modal-intro">「ズン・ズン・ズン・タン！」の <b>タン</b> に合わせて、<kbd>G</kbd> / <kbd>H</kbd> または画面をタップしてください。</p><div class="calibration-readout" id="calibration-readout"><strong>準備ができたら開始</strong><span>8回の「タン」を計測し、極端なズレを除いて中央値を出します。</span></div><div class="calibration-progress"><div id="calibration-progress-bar"></div></div><div class="modal-actions"><button class="button quiet" data-close="calibration-modal">閉じる</button><button class="button primary" id="calibration-start">計測開始</button><button class="button quiet hidden" id="calibration-apply">設定に反映</button></div></div></div>
+  <div class="modal-backdrop hidden" id="shortcuts-modal"><div class="modal-card shortcuts-card"><div class="modal-header"><div><span class="eyebrow">KEY BINDINGS</span><h2>ショートカット設定</h2></div><button class="icon-button" data-close="shortcuts-modal">×</button></div><p class="modal-intro">変更したい行のキーを押してから、新しいキーを入力してください。設定はこのブラウザに保存されます。</p><div id="shortcut-list" class="shortcut-list"></div><div class="modal-actions"><button class="button quiet" id="shortcuts-reset">初期値に戻す</button><button class="button primary" data-close="shortcuts-modal">閉じる</button></div></div></div>
+  <div class="game-overlay hidden" id="game-overlay">
+    <div class="game-backdrop" id="game-backdrop"></div><div class="game-vignette"></div>
+    <section class="game-screen" id="game-screen">
+      <div class="game-hud"><div class="hud-left"><button id="pause-game" class="pause-button" aria-label="ポーズ">Ⅱ</button><div class="life-wrap"><span>LIFE</span><div class="life-track"><div id="life-fill"></div></div><b id="life-number">100</b></div></div><div class="hud-center"><span id="game-song-title">曲名</span><small id="game-song-artist">作者</small></div><div class="hud-right"><div class="hud-stat"><span>SCORE</span><b id="game-score">0000000</b></div><div class="hud-stat"><span>TECHNIQUE</span><b id="game-tech">100.00%</b></div></div></div>
+      <div class="game-stage"><div class="skill-callout" id="skill-callout"><div class="skill-copy"><span id="skill-line"></span><strong id="skill-name">仮スキル Lv1</strong><p id="skill-description">仮スキルなので<br>音ゲーに何も変化はない。</p><small id="skill-quote"></small></div><img id="skill-portrait" src="assets/characters/test%20sakaguti.png" alt=""></div><div class="playfield-shell"><div class="combo-display"><strong id="game-combo">0</strong><span>COMBO</span><div id="judgement">&nbsp;</div></div><div id="playfield" class="playfield"><div id="note-layer" class="note-layer"></div><div class="judgement-line"></div><div class="lane-keys"><span>D</span><span>F</span><span>G</span><span>H</span><span>J</span><span>K</span></div></div></div></div>
+      <div class="game-footer"><div class="footer-rank"><span>TECH RANK</span><b id="game-rank">F</b></div><div class="footer-progress"><div class="progress-track"><i id="game-progress"></i></div><span id="game-song-time">00:00 / 00:00</span></div><div class="footer-combo-rank"><span>COMBO RANK</span><b id="combo-rank">—</b></div></div>
+    </section>
+    <div class="countin-layer hidden" id="countin-layer"><div class="countin-card"><img id="countin-cover" alt=""><span class="eyebrow">NOW PERFORMING</span><h1 id="countin-title"></h1><p id="countin-artist"></p><div class="difficulty-badge" id="countin-difficulty">NORMAL</div><p class="countin-chart-author" id="countin-chart-author"></p><div class="countdown" id="countdown-number">3</div><small>まもなく開演します</small></div></div>
+    <div class="resume-countdown hidden" id="resume-countdown">3</div><div class="game-dialog hidden" id="pause-dialog"><div class="game-dialog-card"><span class="eyebrow">PAUSED</span><h2>一時休演</h2><p>音楽と譜面はここで停止しています。</p><button class="button primary full-button" id="resume-game">再開</button><button class="button quiet full-button" id="pause-settings">音量設定</button><div id="pause-volume" class="hidden"><label class="field">音楽の音量 <span id="music-volume-value">100%</span><input id="music-volume" type="range" min="0" max="100" value="100"></label><label class="field">ノーツのタッチ音 <span id="sfx-volume-value">55%</span><input id="sfx-volume" type="range" min="0" max="100" value="55"></label></div><button class="button quiet full-button" id="restart-game">最初からやり直す</button><button class="button quiet full-button" id="leave-game">エディタへ戻る</button></div></div>
+    <div class="game-dialog hidden" id="result-dialog"><div class="game-dialog-card result-card"><span class="eyebrow" id="result-eyebrow">PERFORMANCE RESULT</span><h2 id="result-title">演奏終了</h2><div class="result-rank" id="result-rank">F</div><div class="result-grid"><div><span>SCORE</span><b id="result-score">0</b></div><div><span>TECHNIQUE</span><b id="result-tech">0.00%</b></div><div><span>MAX COMBO</span><b id="result-combo">0</b></div><div><span>SCORE RANK</span><b id="result-score-rank">F</b></div><div><span>TECHNIQUE RANK</span><b id="result-tech-rank">F</b></div><div><span>COMBO RANK</span><b id="result-combo-rank">F</b></div><div><span>PERFECT / GREAT / OK / BAD</span><b id="result-perfect">0 / 0 / 0 / 0</b></div></div><button class="button primary full-button" id="result-back">エディタへ戻る</button><button class="button quiet full-button" id="result-retry">もう一度</button></div></div>
+  </div>
+  <script src="app.js?v=20261215y"></script>
+<div class="modal-backdrop hidden" id="back-dialog"><div class="modal-card"><div class="modal-header"><h2>ベータ版ゲーム画面にもどりますか？</h2></div><div class="modal-actions" style="flex-direction:column;align-items:stretch"><button class="button primary" id="back-yes" onclick="location.href='index.html'">はい</button><button class="button" id="back-export">JSONを書き出す</button><button class="button quiet" id="back-stay" onclick="document.getElementById('back-dialog').classList.add('hidden')">まだ作業する</button></div></div></div></body>
+</html>

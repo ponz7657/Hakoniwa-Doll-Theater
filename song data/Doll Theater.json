@@ -1,0 +1,1576 @@
+{
+  "format": "hakoniwa-chart",
+  "version": 1,
+  "metadata": {
+    "title": "Doll Theater",
+    "artist": "9dariZaka",
+    "difficulty": "EXPERT",
+    "level": 20,
+    "chartAuthor": "坂口"
+  },
+  "initial": {
+    "bpm": 104,
+    "numerator": 4,
+    "denominator": 4
+  },
+  "tempos": [
+    {
+      "beat": 0,
+      "bpm": 104,
+      "rampBeats": 32,
+      "toBpm": 158
+    }
+  ],
+  "meters": [],
+  "speeds": [],
+  "durationBeats": 140,
+  "notes": [
+    {
+      "id": "wkwsdvau",
+      "beat": 0,
+      "lane": 0,
+      "type": "wide-long",
+      "duration": 1,
+      "span": 3
+    },
+    {
+      "id": "da81l09k",
+      "beat": 1.5,
+      "lane": 3,
+      "type": "wide-long",
+      "duration": 1,
+      "span": 3
+    },
+    {
+      "id": "kv3nuiui",
+      "beat": 3.5,
+      "lane": 0,
+      "type": "offbeat"
+    },
+    {
+      "id": "yg8w7pcl",
+      "beat": 3.5,
+      "lane": 5,
+      "type": "offbeat"
+    },
+    {
+      "id": "32zzfedh",
+      "beat": 4.5,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "e93rupuh",
+      "beat": 4.5000000009,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "ghmwo4mp",
+      "beat": 5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "fe91hc86",
+      "beat": 5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "6trrwt2x",
+      "beat": 5.5,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "zdto0fdq",
+      "beat": 5.5,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "iupk8qok",
+      "beat": 8,
+      "lane": 3,
+      "type": "wide-long",
+      "duration": 1,
+      "span": 3
+    },
+    {
+      "id": "erwkpoa1",
+      "beat": 9.5,
+      "lane": 0,
+      "type": "wide-long",
+      "duration": 1,
+      "span": 3
+    },
+    {
+      "id": "6l88cp0k",
+      "beat": 11.5,
+      "lane": 0,
+      "type": "offbeat"
+    },
+    {
+      "id": "ub5dgmpl",
+      "beat": 11.5,
+      "lane": 5,
+      "type": "offbeat"
+    },
+    {
+      "id": "bj5jnq7x",
+      "beat": 12.5,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "z04k8t3k",
+      "beat": 12.5,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "jxhpo99z",
+      "beat": 13,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "0qol2glf",
+      "beat": 13,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "wtvyte6n",
+      "beat": 13.5,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "pko4c75h",
+      "beat": 13.5,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "hsokpc4q",
+      "beat": 14,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "bnbs70z8",
+      "beat": 14,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "tt9wznig",
+      "beat": 14.5,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "rttq49ur",
+      "beat": 14.5,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "sru9fzlf",
+      "beat": 15,
+      "lane": 4,
+      "type": "long",
+      "duration": 0.5
+    },
+    {
+      "id": "kb4sn85h",
+      "beat": 15,
+      "lane": 1,
+      "type": "long",
+      "duration": 0.5
+    },
+    {
+      "id": "mmfwtdg8",
+      "beat": 16,
+      "lane": 0,
+      "type": "skill"
+    },
+    {
+      "id": "g1p02hxz",
+      "beat": 16,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "c6l1njyz",
+      "beat": 17,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "smvubuz8",
+      "beat": 18,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "hrq71fpp",
+      "beat": 18.5,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "fiz92x4f",
+      "beat": 19,
+      "lane": 2,
+      "type": "wide-long",
+      "duration": 0.5,
+      "span": 2
+    },
+    {
+      "id": "53tq03hi",
+      "beat": 20,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "n8kk88ma",
+      "beat": 20.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "zxga0bqs",
+      "beat": 21,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "envx20u6",
+      "beat": 22,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "skg65qav",
+      "beat": 22.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "in3bgca3",
+      "beat": 23,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "jl148bwz",
+      "beat": 24,
+      "lane": 0,
+      "type": "long",
+      "duration": 1
+    },
+    {
+      "id": "kzk2dj20",
+      "beat": 24,
+      "lane": 5,
+      "type": "long",
+      "duration": 1
+    },
+    {
+      "id": "tw1qykgp",
+      "beat": 25.5,
+      "lane": 1,
+      "type": "long",
+      "duration": 1
+    },
+    {
+      "id": "yxtlgewr",
+      "beat": 25.5,
+      "lane": 4,
+      "type": "long",
+      "duration": 1
+    },
+    {
+      "id": "c64wqa2i",
+      "beat": 27.5,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "uzen7utm",
+      "beat": 27.5,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "gpzvqc7z",
+      "beat": 28,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "3h3wv96j",
+      "beat": 28.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rfeyddzh",
+      "beat": 29,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "ovzb0ri2",
+      "beat": 29.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "czeeuv4t",
+      "beat": 30,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "8q1wh5b1",
+      "beat": 30,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "nxuupfk6",
+      "beat": 30.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "rf1otivu",
+      "beat": 30.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "f3rn2bhq",
+      "beat": 31,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "zyvbjvb2",
+      "beat": 31,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "gp37v6ug",
+      "beat": 31.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "ggxvfr80",
+      "beat": 31.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "svl03vi3",
+      "beat": 32,
+      "lane": 5,
+      "type": "skill"
+    },
+    {
+      "id": "vktbb0n9",
+      "beat": 32,
+      "lane": 0,
+      "type": "long",
+      "duration": 1
+    },
+    {
+      "id": "wxlw1jb4",
+      "beat": 33,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "t6n495vt",
+      "beat": 33.5,
+      "lane": 0,
+      "type": "offbeat"
+    },
+    {
+      "id": "2q5cz02m",
+      "beat": 33.5,
+      "lane": 5,
+      "type": "offbeat"
+    },
+    {
+      "id": "wexvmfdd",
+      "beat": 33.5,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "yg4iqxbl",
+      "beat": 33.5,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "xi6ef30p",
+      "beat": 35,
+      "lane": 2,
+      "type": "wide-long",
+      "duration": 0.5,
+      "span": 2
+    },
+    {
+      "id": "1au59smk",
+      "beat": 36,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "jshqyyxs",
+      "beat": 36.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "davdo5pw",
+      "beat": 37,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "b16u10vc",
+      "beat": 37.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "cgywkxuu",
+      "beat": 38,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "929zszxq",
+      "beat": 38,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "smc9stfu",
+      "beat": 38.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "x0bs1jxs",
+      "beat": 38.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "qp99mmrt",
+      "beat": 39,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "15dan6n0",
+      "beat": 39,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "c5y0csgr",
+      "beat": 39.5,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "ym8fs9pk",
+      "beat": 39.5,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "4it81d13",
+      "beat": 40,
+      "lane": 0,
+      "type": "offbeat"
+    },
+    {
+      "id": "2nyczo86",
+      "beat": 40,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "9pjtjuva",
+      "beat": 41,
+      "lane": 5,
+      "type": "offbeat"
+    },
+    {
+      "id": "620wrvxs",
+      "beat": 41,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "meytsd33",
+      "beat": 42,
+      "lane": 2,
+      "type": "wide-long",
+      "duration": 1,
+      "span": 2
+    },
+    {
+      "id": "cmysgpor",
+      "beat": 43.5,
+      "lane": 2,
+      "type": "wide",
+      "span": 2
+    },
+    {
+      "id": "6hxft0hz",
+      "beat": 44,
+      "lane": 0,
+      "type": "wide-long",
+      "duration": 0.5,
+      "span": 2
+    },
+    {
+      "id": "zyld9u3g",
+      "beat": 44,
+      "lane": 4,
+      "type": "wide",
+      "span": 2
+    },
+    {
+      "id": "b4fe5wdo",
+      "beat": 44.5,
+      "lane": 4,
+      "type": "wide",
+      "span": 2
+    },
+    {
+      "id": "65qk5ixy",
+      "beat": 45,
+      "lane": 4,
+      "type": "wide-long",
+      "duration": 0.5,
+      "span": 2
+    },
+    {
+      "id": "5yos19xq",
+      "beat": 45,
+      "lane": 0,
+      "type": "wide",
+      "span": 2
+    },
+    {
+      "id": "j2ftzl6e",
+      "beat": 45.5,
+      "lane": 0,
+      "type": "wide",
+      "span": 2
+    },
+    {
+      "id": "gb1syx0h",
+      "beat": 46,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "x8nfugjc",
+      "beat": 46,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "wmb9l0no",
+      "beat": 46.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "gj10gpvl",
+      "beat": 46.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "bve41i8r",
+      "beat": 47,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "2b0j6lfo",
+      "beat": 47,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "adqp86c6",
+      "beat": 47,
+      "lane": 2,
+      "type": "offbeat"
+    },
+    {
+      "id": "nnp28n3o",
+      "beat": 47,
+      "lane": 3,
+      "type": "offbeat"
+    },
+    {
+      "id": "pe0rr8he",
+      "beat": 48,
+      "lane": 2,
+      "type": "skill"
+    },
+    {
+      "id": "iyb9le98",
+      "beat": 48,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "doi8u0la",
+      "beat": 48.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "o35p38vk",
+      "beat": 48.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "vdp3s33z",
+      "beat": 49,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "a4k1n5lg",
+      "beat": 49,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "8zoakfz9",
+      "beat": 49.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "o1e7uhfx",
+      "beat": 49.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "4pw57oo4",
+      "beat": 50,
+      "lane": 2,
+      "type": "long",
+      "duration": 1
+    },
+    {
+      "id": "ccovru48",
+      "beat": 50,
+      "lane": 3,
+      "type": "long",
+      "duration": 1
+    },
+    {
+      "id": "n62i9xge",
+      "beat": 51.5,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "isxbceaa",
+      "beat": 51.5,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "j6drjo7q",
+      "beat": 52,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "qeeutzxq",
+      "beat": 52.5,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "991r56a5",
+      "beat": 53,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "kfm1vkd0",
+      "beat": 53.5,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lgvfigh4",
+      "beat": 54,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "q1w222d7",
+      "beat": 54.5,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "4zacopno",
+      "beat": 55,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "0lulf5ea",
+      "beat": 55.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "q7m2d83c",
+      "beat": 56,
+      "lane": 1,
+      "type": "long",
+      "duration": 0.5
+    },
+    {
+      "id": "6hr0wenz",
+      "beat": 56,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "7xpg309u",
+      "beat": 56.5,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "7uhuhep2",
+      "beat": 57,
+      "lane": 4,
+      "type": "long",
+      "duration": 0.5
+    },
+    {
+      "id": "4ixevpq0",
+      "beat": 57,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "v93be9xd",
+      "beat": 57.5,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "dxpvyh6n",
+      "beat": 58,
+      "lane": 2,
+      "type": "wide-long",
+      "duration": 1,
+      "span": 2
+    },
+    {
+      "id": "gotvqjp3",
+      "beat": 59.5,
+      "lane": 2,
+      "type": "wide",
+      "span": 2
+    },
+    {
+      "id": "89zhy5ow",
+      "beat": 60,
+      "lane": 1,
+      "type": "offbeat"
+    },
+    {
+      "id": "74psdb7b",
+      "beat": 60,
+      "lane": 4,
+      "type": "offbeat"
+    },
+    {
+      "id": "mpf4mey6",
+      "beat": 61,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "32jzz88u",
+      "beat": 61,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "ko7v1khp",
+      "beat": 61.5,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "luhpjf1s",
+      "beat": 61.5,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "0bt962mv",
+      "beat": 62,
+      "lane": 2,
+      "type": "long",
+      "duration": 0.5
+    },
+    {
+      "id": "wtn8g17a",
+      "beat": 62,
+      "lane": 3,
+      "type": "long",
+      "duration": 0.5
+    },
+    {
+      "id": "e97i6trm",
+      "beat": 63,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "hem8iady",
+      "beat": 63,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "6phoohwm",
+      "beat": 63.5,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "0felmjz6",
+      "beat": 63.5,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "i7a1fad5",
+      "beat": 64,
+      "lane": 1,
+      "type": "skill"
+    },
+    {
+      "id": "ycywa6kq",
+      "beat": 64,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "m6328zls",
+      "beat": 65,
+      "lane": 2,
+      "type": "wide-long",
+      "duration": 0.5,
+      "span": 2
+    },
+    {
+      "id": "ejvxww8g",
+      "beat": 66,
+      "lane": 0,
+      "type": "waltz"
+    },
+    {
+      "id": "ocqt0bhq",
+      "beat": 66,
+      "lane": 5,
+      "type": "waltz"
+    },
+    {
+      "id": "qti8qlys",
+      "beat": 67,
+      "lane": 0,
+      "type": "long",
+      "duration": 0.5
+    },
+    {
+      "id": "y8ofie9v",
+      "beat": 67,
+      "lane": 5,
+      "type": "long",
+      "duration": 0.5
+    },
+    {
+      "id": "kve5dnrd",
+      "beat": 68,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "jlkae2cu",
+      "beat": 68,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "sj9z7oub",
+      "beat": 68.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "l0tuaj4l",
+      "beat": 68.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lzvj6rfl",
+      "beat": 69,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "6fh4gbt2",
+      "beat": 69,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "s53ld15e",
+      "beat": 69.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "3ypy7t5r",
+      "beat": 69.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "rzc1dxox",
+      "beat": 70,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "nk4v7i2e",
+      "beat": 70,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "tf6exggn",
+      "beat": 71,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "cxqfhhpc",
+      "beat": 71,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "i9gr4noz",
+      "beat": 72,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "0uwu9ihf",
+      "beat": 72,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "kcxcdvjv",
+      "beat": 73,
+      "lane": 2,
+      "type": "wide-long",
+      "duration": 0.5,
+      "span": 2
+    },
+    {
+      "id": "lbnq6lpl",
+      "beat": 74,
+      "lane": 0,
+      "type": "waltz"
+    },
+    {
+      "id": "aftyy41u",
+      "beat": 74,
+      "lane": 5,
+      "type": "waltz"
+    },
+    {
+      "id": "to5q9jlw",
+      "beat": 75,
+      "lane": 0,
+      "type": "long",
+      "duration": 0.5
+    },
+    {
+      "id": "hvp10dts",
+      "beat": 75,
+      "lane": 5,
+      "type": "long",
+      "duration": 0.5
+    },
+    {
+      "id": "53uycfat",
+      "beat": 76,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "5s22ekhn",
+      "beat": 76,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "b1is85os",
+      "beat": 76.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "m54dfukb",
+      "beat": 76.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "i48vtr7x",
+      "beat": 77,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "iump125c",
+      "beat": 77,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "6uesxqrz",
+      "beat": 77.5,
+      "lane": 5,
+      "type": "offbeat"
+    },
+    {
+      "id": "lkb7t62t",
+      "beat": 77.5,
+      "lane": 0,
+      "type": "offbeat"
+    },
+    {
+      "id": "365pche3",
+      "beat": 78.5,
+      "lane": 5,
+      "type": "offbeat"
+    },
+    {
+      "id": "p5mp1pmt",
+      "beat": 78.5,
+      "lane": 0,
+      "type": "offbeat"
+    },
+    {
+      "id": "r1gpji10",
+      "beat": 79.5,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "p5fdzop2",
+      "beat": 79.5,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "5jun3x9x",
+      "beat": 80,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "13y5ukx9",
+      "beat": 80,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "13w21a8m",
+      "beat": 81,
+      "lane": 3,
+      "type": "long",
+      "duration": 0.5
+    },
+    {
+      "id": "sgw6hxhc",
+      "beat": 81,
+      "lane": 2,
+      "type": "long",
+      "duration": 0.5
+    },
+    {
+      "id": "qbuib0q5",
+      "beat": 82,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "24bzz6gm",
+      "beat": 82.0000000164,
+      "lane": 1,
+      "type": "skill"
+    },
+    {
+      "id": "1vd33nvr",
+      "beat": 83,
+      "lane": 3,
+      "type": "offbeat"
+    },
+    {
+      "id": "l7yzf2ai",
+      "beat": 83,
+      "lane": 2,
+      "type": "offbeat"
+    },
+    {
+      "id": "ggppo0i8",
+      "beat": 84,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "earogi54",
+      "beat": 84.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "hs4zwcdu",
+      "beat": 85,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "2d9mz7ur",
+      "beat": 85.5,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "kohgb1cp",
+      "beat": 86,
+      "lane": 2,
+      "type": "long",
+      "duration": 1
+    },
+    {
+      "id": "7514dgiz",
+      "beat": 86,
+      "lane": 3,
+      "type": "long",
+      "duration": 1
+    },
+    {
+      "id": "ilrg7zt1",
+      "beat": 88,
+      "lane": 2,
+      "type": "wide-long",
+      "duration": 1,
+      "span": 2
+    },
+    {
+      "id": "5ng34gny",
+      "beat": 89.5,
+      "lane": 2,
+      "type": "wide",
+      "span": 2
+    },
+    {
+      "id": "ndey7sko",
+      "beat": 89.5,
+      "lane": 1,
+      "type": "offbeat"
+    },
+    {
+      "id": "akcu3g92",
+      "beat": 89.5,
+      "lane": 4,
+      "type": "offbeat"
+    },
+    {
+      "id": "msf0ggxf",
+      "beat": 90.5,
+      "lane": 3,
+      "type": "offbeat"
+    },
+    {
+      "id": "qr3dqpxi",
+      "beat": 90.5,
+      "lane": 2,
+      "type": "offbeat"
+    },
+    {
+      "id": "34kf5pwz",
+      "beat": 91.5,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mf6e884t",
+      "beat": 91.5,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "0y2vltra",
+      "beat": 92,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "wsa84vw2",
+      "beat": 92.5,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "7cs4ra1k",
+      "beat": 93,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "iej86wj5",
+      "beat": 93.5,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "prqif1mj",
+      "beat": 94,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "yxiqbgjl",
+      "beat": 94.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "u24f5tgu",
+      "beat": 95,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "nra7f503",
+      "beat": 95.5,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "dd8iz758",
+      "beat": 96,
+      "lane": 2,
+      "type": "wide-long",
+      "duration": 1,
+      "span": 2
+    },
+    {
+      "id": "1sqnbekr",
+      "beat": 98,
+      "lane": 0,
+      "type": "wide",
+      "span": 4
+    },
+    {
+      "id": "jplb2vld",
+      "beat": 98.5,
+      "lane": 2,
+      "type": "wide",
+      "span": 4
+    },
+    {
+      "id": "n0jl8786",
+      "beat": 99,
+      "lane": 0,
+      "type": "wide",
+      "span": 5
+    },
+    {
+      "id": "9nqmybsd",
+      "beat": 99.5,
+      "lane": 1,
+      "type": "wide",
+      "span": 5
+    },
+    {
+      "id": "p0z3shcp",
+      "beat": 100,
+      "lane": 1,
+      "type": "wide-long",
+      "duration": 1,
+      "span": 4
+    },
+    {
+      "id": "t8tcae5m",
+      "beat": 102,
+      "lane": 2,
+      "type": "wide-waltz",
+      "span": 2
+    },
+    {
+      "id": "jhfaoru9",
+      "beat": 104,
+      "lane": 2,
+      "type": "wide-long",
+      "duration": 1,
+      "span": 2
+    },
+    {
+      "id": "eni3cq0i",
+      "beat": 106,
+      "lane": 2,
+      "type": "wide",
+      "span": 4
+    },
+    {
+      "id": "w0xijmtk",
+      "beat": 106.5,
+      "lane": 0,
+      "type": "wide",
+      "span": 4
+    },
+    {
+      "id": "0ketqykn",
+      "beat": 107,
+      "lane": 2,
+      "type": "wide",
+      "span": 4
+    },
+    {
+      "id": "rbkoxsso",
+      "beat": 107.5,
+      "lane": 0,
+      "type": "wide",
+      "span": 4
+    },
+    {
+      "id": "70zia6a0",
+      "beat": 108,
+      "lane": 1,
+      "type": "wide-long",
+      "duration": 1,
+      "span": 4
+    },
+    {
+      "id": "l5vxya93",
+      "beat": 110,
+      "lane": 2,
+      "type": "wide-waltz",
+      "span": 2
+    },
+    {
+      "id": "2bqgsgob",
+      "beat": 112,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "4k4t4hie",
+      "beat": 112.0000000224,
+      "lane": 2,
+      "type": "skill"
+    },
+    {
+      "id": "4bsqfjje",
+      "beat": 113,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vp9or1ul",
+      "beat": 113,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "91mur53h",
+      "beat": 114,
+      "lane": 2,
+      "type": "wide",
+      "span": 2
+    },
+    {
+      "id": "380ufzlk",
+      "beat": 114,
+      "lane": 5,
+      "type": "tap"
+    },
+    {
+      "id": "6vpx5it4",
+      "beat": 115,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vru48kd0",
+      "beat": 115,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "lny7e6yy",
+      "beat": 116,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "4u9oak3c",
+      "beat": 116,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "x66ohw37",
+      "beat": 117,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "c3uh3fxa",
+      "beat": 117,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "1yaj5b6g",
+      "beat": 118,
+      "lane": 2,
+      "type": "wide",
+      "span": 2
+    },
+    {
+      "id": "op4vtou4",
+      "beat": 118,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "ihgtoxbg",
+      "beat": 119,
+      "lane": 4,
+      "type": "tap"
+    },
+    {
+      "id": "krg44e50",
+      "beat": 119,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "y9m5sd4l",
+      "beat": 120,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "dske136s",
+      "beat": 121,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "bntazb38",
+      "beat": 122,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "v7p4tscv",
+      "beat": 123,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "n6zdzhsi",
+      "beat": 124,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "7fowz8ai",
+      "beat": 125,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "njoqrj83",
+      "beat": 126,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "ku5o065f",
+      "beat": 127,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "akutlt20",
+      "beat": 127.5,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "edh627nk",
+      "beat": 128,
+      "lane": 2,
+      "type": "wide-long",
+      "duration": 4,
+      "span": 2
+    }
+  ],
+  "media": {
+    "audioName": "Doll Theater.mp3",
+    "audioDuration": 54.363646,
+    "audioFile": "Doll Theater.mp3",
+    "coverFile": "Doll Theater.jpg"
+  },
+  "savedAt": 1797297708252
+}

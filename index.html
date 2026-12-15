@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hakoniwa Doll Theater — H-Doll-T</title>
+<link rel="stylesheet" href="beta.css?v=20261215y">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"></head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+
+<!-- タイトル画面 -->
+<section id="screen-title" class="screen active">
+  <div class="title-inner" id="title-tap" role="button" tabindex="0" aria-label="タッチして曲選択へ">
+    <div class="title-rule"><span></span><i class="diamond" aria-hidden="true"></i><span></span></div>
+    <p class="title-eyebrow">H-Doll-T</p>
+    <h1 class="title-main">Hakoniwa<br>Doll Theater</h1>
+    <p class="title-reading">ハコニワ ドール シアター</p>
+    <p class="title-version">ベータ版&nbsp;Ver0.1.0</p>
+    <p class="title-touch">— 画面をタッチしてください —</p>
+  </div>
+  <button class="corner-btn" id="title-help" type="button">はじめに</button>
+</section>
+
+<!-- 曲選択 -->
+<section id="screen-select" class="screen">
+  <header class="bar">
+    <button class="brand brand-home" id="brand-home" type="button" aria-label="タイトルへ戻る"><span class="brand-mark">◇</span><span class="brand-text"><strong>H-Doll-T</strong><small>SONG SELECT</small></span></button>
+    <div class="bar-actions">
+      <button class="btn" id="open-json" type="button">JSONを開く</button>
+      <input type="file" id="json-file" accept=".json,application/json" class="visually-hidden">
+      <button class="btn" id="open-audio" type="button">音源を開く</button>
+      <input type="file" id="audio-file" accept="audio/*,.mp3,.wav,.ogg,.m4a" class="visually-hidden">
+      <button class="btn" id="open-cover" type="button">ジャケットを開く</button>
+      <input type="file" id="cover-file" accept="image/*" class="visually-hidden">
+      <button class="btn" id="open-settings" type="button">設定</button>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="control-group" aria-label="難易度で絞り込み">
+      <span class="control-label">絞り込み</span>
+      <div class="chips" id="filter-chips"></div>
+    </div>
+    <div class="control-group">
+      <label class="control-label" for="sort-select">並び替え</label>
+      <select id="sort-select">
+        <option value="title">曲名順</option>
+        <option value="artist">作者名順</option>
+        <option value="level">レベル順</option>
+        <option value="chartAuthor">譜面作者名順</option>
+      </select>
+    </div>
+  </div>
+
+  <main class="select-main">
+    <button class="nav-arrow" id="prev-song" type="button" aria-label="前の曲">‹</button>
+    <div class="song-stage">
+      <div id="song-card" class="song-card">
+        <div class="card-left">
+          <p class="song-source" id="song-source"></p><img class="song-cover hidden" id="song-cover" alt="">
+          <h2 id="song-title">読み込み中…</h2>
+          <p class="song-artist" id="song-artist"></p>
+          <p class="song-chart-author" id="song-chart-author"></p>
+        </div>
+        <div class="card-right">
+          <div class="difficulty-row" id="difficulty-row" role="listbox" aria-label="難易度"></div>
+          <p class="song-level" id="song-level"></p>
+          <div class="record" id="song-record"></div>
+          <button class="btn primary play-btn" id="play-btn" type="button">公演開始</button>
+          <div class="card-sub-actions">
+            <button class="btn danger hidden" id="delete-user-song" type="button">この曲を削除</button>
+            <button class="btn quiet hidden" id="reset-record" type="button">最高記録をリセット</button>
+          </div>
+          <p class="keys-hint">左右キーで曲を変更　上下キーで難易度を変更</p>
+        </div>
+      </div>
+      <div class="song-list-wrap">
+        <ol class="song-list" id="song-list"></ol>
+        <p class="record-note">最高スコアなどの記録はこの端末にのみ保存され、製品版へは引き継がれません。大切な記録はスクリーンショットで残してください。</p>
+      </div>
+    </div>
+    <button class="nav-arrow" id="next-song" type="button" aria-label="次の曲">›</button>
+  </main>
+  <button class="corner-btn" id="open-tutorial" type="button">チュートリアル</button>
+</section>
+
+<!-- 設定 -->
+<section id="screen-settings" class="screen">
+  <header class="bar">
+    <button class="btn" data-back type="button">戻る</button>
+    <div class="brand"><div><strong>設定</strong><small>SETTINGS</small></div></div>
+    <span class="bar-spacer"></span>
+  </header>
+  <main class="panel">
+    <div class="field">
+      <label for="set-offset">音ズレ対策（ms）</label>
+      <div class="field-row">
+        <input type="number" id="set-offset" step="1" min="-500" max="500">
+        <button class="btn" id="open-calibration" type="button">音ズレチェッカー</button>
+      </div>
+      <p class="field-note">音と判定のずれをミリ秒単位で調整します（-500〜500）。チェッカーで最適値を測れます。</p>
+    </div>
+    <div class="field">
+      <label for="set-speed">ノーツが流れる速さ <span class="field-value" id="speed-value"></span></label>
+      <input type="range" id="set-speed" min="-40" max="40" step="1">
+      <p class="field-note">音ゲー経験者はスマホ版1.5倍、PC版2.0倍がおすすめです。</p>
+    </div>
+    <div class="field">
+      <label for="set-music-volume">曲の音量 <span class="field-value" id="music-volume-value"></span></label>
+      <input type="range" id="set-music-volume" min="0" max="100" step="1">
+    </div>
+    <div class="field">
+      <label for="set-sfx-volume">ノーツの音量 <span class="field-value" id="sfx-volume-value"></span></label>
+      <input type="range" id="set-sfx-volume" min="0" max="100" step="1">
+    </div>
+    <div class="field code-field">
+      <label for="set-code">コード</label>
+      <div class="field-row">
+        <input type="text" id="set-code" autocomplete="off" placeholder="">
+        <button class="btn" id="submit-code" type="button">入力</button>
+      </div>
+      <p class="field-note" id="code-message"></p>
+    </div>
+  </main>
+</section>
+
+<!-- チュートリアル -->
+<section id="screen-tutorial" class="screen">
+  <header class="bar">
+    <button class="btn" data-back type="button">戻る</button>
+    <div class="brand"><div><strong>チュートリアル</strong><small>TUTORIAL</small></div></div>
+    <span class="bar-spacer"></span>
+  </header>
+  <main class="panel center-panel">
+    <p class="placeholder-title">チュートリアルは準備中です</p>
+    <p class="field-note">もうしばらくお待ちください。</p>
+  </main>
+</section>
+
+<!-- エラー -->
+<section id="screen-error" class="screen">
+  <main class="panel center-panel">
+    <p class="eyebrow">ERROR</p>
+    <h2>譜面データに問題があります</h2>
+    <p class="field-note">song data フォルダーの譜面に問題があります。中身をご確認ください。問題のある譜面は曲選択に表示されません。</p>
+    <ul class="error-list" id="error-list"></ul>
+    <button class="btn" id="error-continue" type="button">このまま曲選択へ</button>
+  </main>
+</section>
+
+<!-- 説明モーダル -->
+<div class="modal-backdrop hidden" id="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-title">
+  <div class="modal-card">
+    <p class="eyebrow">WELCOME</p>
+    <h2 id="help-title">はじめに</h2>
+    <div class="help-body">
+      <p>ようこそ、Hakoniwa Doll Theater へ。本サイトは個人制作中のベータ版です。至らない点もあるかと存じますが、温かく見守っていただけますと幸いです。</p>
+      <p>スマートフォンとPC、どちらでもお遊びいただけます。プレイの際は、画面を横向きにしてお楽しみください。</p>
+      <p>iOSをお使いの方は、プレイ中の誤操作を防ぐため、アクセスガイドの設定をおすすめいたします。</p>
+      <p>ブラウザのバーを完全に消したい場合は、Safariの共有ボタンから「ホーム画面に追加」して、そこから開いてください。最初からバーなしで始まります。</p>
+      <p>初めての方は、音ズレやノーツの速さを合わせられるよう、チュートリアルの前に設定を開くのがおすすめです。そのあと、チュートリアルからご覧ください。</p>
+      <p>最高スコアなどの記録はこの端末にのみ保存され、製品版へは引き継がれません。大切な記録はスクリーンショットで残してください。</p>
+    </div>
+    <button class="btn primary" id="help-close" type="button">閉じる</button>
+  </div>
+</div>
+
+<!-- 重複モーダル -->
+<div class="modal-backdrop hidden" id="record-reset-modal" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <p class="eyebrow">BEST RECORD</p>
+    <h2>最高記録をリセットしますか</h2>
+    <p class="field-note" id="record-reset-text"></p>
+    <div class="modal-actions vertical">
+      <button class="btn danger" id="record-reset-confirm" type="button">リセットする</button>
+      <button class="btn quiet" id="record-reset-cancel" type="button">やめる</button>
+    </div>
+  </div>
+</div>
+<div class="modal-backdrop hidden" id="duplicate-modal" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <p class="eyebrow">USER SONG DATA</p>
+    <h2>同じ譜面が既にあります</h2>
+    <p class="field-note" id="duplicate-text"></p>
+    <div class="modal-actions vertical">
+      <button class="btn primary" id="dup-overwrite" type="button">上書きで追加する</button>
+      <button class="btn" id="dup-number" type="button">名前の最後に番号をつけて追加する</button>
+      <button class="btn quiet" id="dup-cancel" type="button">追加しない</button>
+    </div>
+  </div>
+</div>
+
+<!-- 音ズレチェッカー -->
+<div class="modal-backdrop hidden" id="calibration-modal" role="dialog" aria-modal="true" aria-labelledby="calibration-title">
+  <div class="modal-card">
+    <p class="eyebrow">CALIBRATION</p>
+    <h2 id="calibration-title">音ズレチェッカー</h2>
+    <p class="field-note">「ズン・ズン・ズン・タン！」の「タン！」の時に、画面をタッチするかGキー／Hキーを押してください。8回計測します。</p>
+    <div class="calibration-readout" id="calibration-readout"><strong>準備ができたら開始</strong><span>8回の「タン」を計測し、極端なズレを除いて中央値を出します。</span></div>
+    <div class="calibration-progress"><div id="calibration-progress-bar"></div></div>
+    <div class="modal-actions vertical">
+      <button class="btn primary" id="calibration-start" type="button">開始</button>
+      <button class="btn primary hidden" id="calibration-apply" type="button">この設定を適用</button>
+      <button class="btn quiet" id="calibration-close" type="button">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<!-- 削除確認モーダル -->
+<div class="modal-backdrop hidden" id="delete-modal" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <p class="eyebrow">USER SONG DATA</p>
+    <h2>この曲を削除しますか</h2>
+    <p class="field-note" id="delete-text"></p>
+    <div class="modal-actions vertical">
+      <button class="btn danger" id="delete-confirm" type="button">削除する</button>
+      <button class="btn quiet" id="delete-cancel" type="button">やめる</button>
+    </div>
+  </div>
+</div>
+
+<p class="toast hidden" id="toast" role="status"></p>
+<script src="beta.js?v=20261215y"></script>
+</body>
+</html>

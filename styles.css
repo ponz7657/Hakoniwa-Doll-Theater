@@ -1,0 +1,397 @@
+:root{color-scheme:dark;--bg:#17151b;--panel:#1e1b23;--panel2:#24212a;--panel3:#2c2832;--line:#39343f;--muted:#948d9a;--text:#f1edf3;--gold:#d7b985;--gold2:#f0d5a2;--purple:#a88dd6;--cyan:#54e0e8;--coral:#ff7c81;--lime:#b4ef62;--violet:#bd8cff;--blue:#6cbaff;--yellow:#ffe46c;--red:#fa656c;--mono:'DM Mono',monospace;--sans:'DM Sans','Noto Sans JP',sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:13px}button,input,select{font:inherit}button{color:inherit;cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.app-shell{height:100vh;min-height:640px;display:flex;flex-direction:column;background:radial-gradient(ellipse at 42% 0%,#28222e 0,transparent 55%),var(--bg)}.topbar{height:70px;flex:0 0 70px;display:flex;align-items:center;padding:0 22px;border-bottom:1px solid var(--line);background:rgba(23,21,27,.88);gap:28px;z-index:2}.brand{width:220px;display:flex;gap:11px;align-items:center}.brand-mark{width:36px;height:36px;border:1px solid #a99169;border-radius:11px;display:grid;place-items:center;color:var(--gold2);font-size:18px;background:linear-gradient(145deg,#453a43,#211e28);box-shadow:inset 0 0 16px #d7b98518}.brand strong{display:block;font-size:14px;letter-spacing:.08em}.brand small{font:9px var(--mono);color:var(--gold);letter-spacing:.2em}.project-title{display:flex;align-items:center;gap:12px;min-width:240px}.project-title strong{font-weight:600;font-size:14px}.eyebrow{display:block;color:var(--gold);font:9px var(--mono);letter-spacing:.18em}.save-state{color:#8fae9d;font-size:11px}.save-state.unsaved{color:var(--gold)}.top-actions{margin-left:auto;display:flex;align-items:center;gap:8px}.button{height:35px;border:1px solid var(--line);border-radius:7px;padding:0 13px;background:#28242e;color:#ded8e3;transition:.18s}.button:hover,.small-button:hover,.icon-button:hover{border-color:#81758c;background:#342e3b}.button.primary{background:linear-gradient(135deg,#c5a975,#a68c61);border-color:#d5be91;color:#1f1b1c;font-weight:700;box-shadow:0 3px 16px #d7b9851c}.button.primary:hover{filter:brightness(1.08)}.button.quiet{background:transparent}.button:disabled{opacity:.45;cursor:not-allowed}.workspace{flex:1;min-height:0;display:grid;grid-template-columns:258px minmax(450px,1fr) 265px;gap:0}.sidebar{overflow-y:auto;background:#1b191f}.left-panel{border-right:1px solid var(--line)}.right-panel{border-left:1px solid var(--line)}.panel-section{padding:17px 16px 18px;border-bottom:1px solid #332e38}.section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.section-head h2{font-size:12px;letter-spacing:.07em;margin:0;font-weight:600}.mini-tag{font:8px var(--mono);letter-spacing:.14em;color:#827a87;border:1px solid #39333f;padding:3px 5px;border-radius:4px}.cover-pick{height:130px;width:130px;margin:0 auto 16px;border-radius:8px;border:1px dashed #5c5261;background:linear-gradient(135deg,#28232c,#201d25);display:grid;place-items:center;position:relative;overflow:hidden;cursor:pointer}.cover-pick img{width:100%;height:100%;object-fit:cover;display:none}.cover-pick.has-image img{display:block}.cover-pick.has-image .cover-placeholder{display:none}.cover-placeholder{display:flex;flex-direction:column;align-items:center;gap:5px;color:var(--muted)}.cover-placeholder span{font-size:25px;color:var(--gold)}.cover-placeholder small{font-size:10px}.field{display:block;font-size:10px;color:#aaa3ae;margin:10px 0 0}.field input:not([type=range]),.field select{display:block;width:100%;height:32px;margin-top:5px;padding:0 9px;background:#242129;border:1px solid #3a3540;border-radius:5px;color:#e7e1e9;font-size:12px}.field input::placeholder{color:#6e6873}.two-fields{display:grid;grid-template-columns:1fr 1fr;gap:9px}.file-field{margin-top:12px}.file-picker{height:34px;display:flex;align-items:center;justify-content:space-between;background:#242129;border:1px solid #3a3540;border-radius:5px;padding:0 5px 0 9px;margin-top:5px;color:#c8c1ce;font-size:11px}.file-picker span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.icon-button{border:1px solid #49424e;background:#302b35;border-radius:5px;padding:5px 9px;color:#ddd5e1}.audio-info{font-size:9px;color:#746d78;margin:6px 0 0}.field-note{font-size:9px;color:#746d78;margin:12px 0 7px}.event-buttons{display:grid;grid-template-columns:1fr 1fr;gap:5px}.event-buttons .small-button:last-child{grid-column:1 / -1}.small-button{border:1px solid #423c47;border-radius:5px;background:#28242d;color:#c7c0cb;padding:6px 8px;font-size:10px;transition:.15s}.event-list{display:grid;gap:5px;margin-top:9px}.event-item{display:flex;gap:7px;align-items:center;font:9px var(--mono);color:#aba3af;padding:6px 7px;border-radius:5px;background:#242129}.event-item span{color:var(--gold);min-width:39px}.event-item strong{font-weight:400;color:#ded7e2;flex:1}.event-item button{border:0;background:none;color:#827a87;padding:0 2px}.count-pill{color:var(--yellow);font:10px var(--mono);background:#ffe46c14;padding:4px 7px;border-radius:10px}.hint-box{font-size:10px;line-height:1.6;color:#a59da8;padding:8px 9px;border-radius:5px;background:#28242d}.hint-box.warning{color:#edc087;background:#edc08712}.compact-section{padding-top:13px;padding-bottom:13px}.compact-section .section-head{margin-bottom:9px}.validation-list{display:grid;gap:6px}.validation-item{font-size:10px;display:flex;gap:6px;align-items:flex-start;color:#a9a2ad;line-height:1.4}.validation-item .state{color:#9bbc9e}.validation-item.warn .state{color:#dcb274}.editor-area{min-width:0;display:flex;flex-direction:column;background:#201e24}.toolstrip{height:56px;flex:0 0 56px;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 13px;gap:9px;background:#211e26}.tool-group{display:flex;gap:3px}.tool-button{height:39px;width:49px;border:1px solid transparent;background:transparent;border-radius:6px;color:#bbb4c0;font-size:17px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}.tool-button span{font-size:8px;color:#a39ba8}.tool-button:hover{background:#2d2932}.tool-button.active{background:#393340;border-color:#675c6d;color:var(--gold2);box-shadow:inset 0 -2px var(--gold)}.tool-button.active span{color:#e0d1b4}.tool-divider{height:26px;border-left:1px solid #403a45;margin:0 3px}.select-label{display:flex;align-items:center;gap:5px;color:#938b98;font-size:10px;white-space:nowrap}.select-label select{height:27px;background:#29252e;color:#d3cbd7;border:1px solid #423c47;border-radius:4px;padding:0 5px;font-size:10px}.tool-spacer{flex:1}.danger-quiet{color:#c78c8c}.timeline-wrap{flex:1;min-height:250px;overflow:auto;position:relative;background:#201e24;scrollbar-color:#5c5262 #242129;scrollbar-width:thin}.timeline-wrap::-webkit-scrollbar{height:11px;width:10px}.timeline-wrap::-webkit-scrollbar-thumb{background:#564d5d;border:3px solid #242129;border-radius:8px}.timeline-wrap::-webkit-scrollbar-track{background:#242129}#timeline{display:block;cursor:crosshair}.timeline-legend{height:32px;flex:0 0 32px;border-top:1px solid #332e38;border-bottom:1px solid #332e38;display:flex;align-items:center;gap:12px;padding:0 14px;font-size:9px;color:#9d96a2;white-space:nowrap}.timeline-legend>span{display:flex;align-items:center;gap:4px}.dot{height:7px;width:7px;border-radius:50%;display:inline-block}.cyan{background:var(--cyan)}.coral{background:var(--coral)}.lime{background:var(--lime)}.violet{background:var(--violet)}.blue{background:var(--blue)}.yellow{background:var(--yellow)}.legend-help{margin-left:auto;color:#716b76}.transport{height:82px;flex:0 0 82px;display:flex;align-items:center;gap:13px;padding:0 16px;background:#1b191f}.transport-buttons{display:flex;gap:4px}.transport-btn{width:30px;height:29px;border-radius:5px;border:1px solid #423c47;background:#28242d;color:#c9c1ce;font-size:11px}.transport-btn:hover{border-color:#82758d}.play-btn{color:var(--gold2);font-size:13px}.transport-time{width:105px}.transport-time strong{display:block;font:12px var(--mono);color:#e0d9e4}.transport-time span{font-size:9px;color:#8f8793}.transport-track{flex:1;min-width:70px;position:relative}.transport-track input{width:100%;accent-color:var(--gold);height:13px;display:block}.loop-caption{font-size:9px;color:#8e8792;margin-top:4px}.transport-shortcuts{font-size:9px;color:#716b76;white-space:nowrap}.transport-shortcuts kbd,kbd{font:9px var(--mono);border:1px solid #514958;border-radius:3px;padding:2px 4px;color:#c7becb;background:#28242d}.sidebar input[type=range]{width:100%;accent-color:var(--gold);margin:9px 0 0}.inline-value{float:right;color:var(--gold2);font:10px var(--mono)}.check-row{display:flex;align-items:center;gap:7px;font-size:10px;color:#a9a1ad;margin:8px 0 10px}.check-row input{accent-color:var(--gold)}.preview-buttons{display:flex;gap:6px;margin-top:6px}.full-button{width:100%;justify-content:center}.auto-button{border-color:#65587b;background:#302a3a;color:#dccbfa}.auto-button:hover{background:#3e344a}.loop-test-row{display:flex;align-items:center;justify-content:space-between;margin-top:9px;color:#827b87;font-size:9px}.settings-section{margin-top:auto}.setting-caption{color:#7c7580;font-size:9px;margin:0 0 12px}.settings-foot{padding-top:9px;border-top:1px solid #342f39;display:grid;gap:5px;color:#756e79;font:9px var(--mono)}.modal-backdrop{position:fixed;inset:0;background:#0b0a0dd9;z-index:20;display:grid;place-items:center;padding:20px}.hidden{display:none!important}.modal-card{width:min(440px,100%);border:1px solid #504653;border-radius:12px;background:linear-gradient(140deg,#28242d,#1e1b22);box-shadow:0 20px 90px #0009;padding:21px}.modal-header{display:flex;align-items:flex-start;justify-content:space-between}.modal-header h2{font-size:18px;margin:5px 0 0}.modal-header .icon-button{font-size:17px;padding:3px 9px}.modal-body{padding:13px 0 3px}.modal-body .field{margin-top:10px}.modal-body .field:first-child{margin-top:0}.modal-actions{display:flex;justify-content:flex-end;gap:7px;margin-top:17px}.modal-intro{font-size:11px;line-height:1.8;color:#b5acba}.calibration-card{width:min(500px,100%)}.calibration-readout{height:100px;border:1px solid #403a45;border-radius:8px;margin-top:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#211e26;text-align:center}.calibration-readout strong{color:var(--gold2);font-size:15px}.calibration-readout span{color:#908895;font-size:10px}.calibration-progress{height:4px;background:#39333d;border-radius:5px;margin-top:10px;overflow:hidden}.calibration-progress div{height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--yellow));transition:width .2s}.game-overlay{position:fixed;inset:0;z-index:30;overflow:hidden;background:#100f14;color:white}.game-backdrop,.game-vignette{position:absolute;inset:-35px;background-size:cover;background-position:center;filter:blur(20px) brightness(.26) saturate(.72);transform:scale(1.08)}.game-vignette{background:radial-gradient(ellipse at center,#14111955,#08070be8 85%);filter:none;transform:none}.game-screen{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;max-width:1250px;margin:0 auto;padding:17px 22px 14px}.game-hud{height:65px;flex:0 0 65px;display:grid;grid-template-columns:1fr 1fr 1fr;align-items:start}.hud-left{display:flex;align-items:center;gap:12px}.pause-button{width:31px;height:31px;border:1px solid #aa976b;border-radius:8px;background:#211e25c9;color:var(--gold2);font-size:13px}.life-wrap{width:min(205px,70%);display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:7px;font:8px var(--mono);color:#c7bdca}.life-wrap b{font-weight:400;color:#e7dfeb}.life-track{height:7px;border-radius:10px;background:#4b3844;overflow:hidden}.life-track div{width:100%;height:100%;background:linear-gradient(90deg,#c56d77,#e3b97c);transition:width .2s}.hud-center{text-align:center;line-height:1.4}.hud-center span{font-size:12px;letter-spacing:.04em}.hud-center small{display:block;color:#aaa0ae;font-size:9px}.hud-right{display:flex;justify-content:flex-end;gap:23px}.hud-stat{text-align:right}.hud-stat span,.footer-rank span,.footer-combo-rank span{display:block;font:8px var(--mono);letter-spacing:.1em;color:#a79caa}.hud-stat b{font:13px var(--mono);color:#f3e8d8}.game-stage{position:relative;flex:1;min-height:0;display:flex;align-items:stretch;justify-content:center}.playfield-shell{position:relative;width:min(450px,52vw);height:100%;min-width:280px;z-index:1}.playfield{position:absolute;inset:0 0 31px;display:grid;grid-template-columns:repeat(6,1fr);overflow:hidden;background:linear-gradient(180deg,#19151d99,#211b2bce 75%,#352943dd);border-left:1px solid #a891c321;border-right:1px solid #a891c321;touch-action:none}.playfield::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(16.666% - 1px),#e3d9ed26 calc(16.666% - 1px) 16.666%);pointer-events:none}.playfield::after{content:"";position:absolute;left:0;right:0;top:0;bottom:0;background:repeating-linear-gradient(180deg,#fff0 0 10%,#efd9ff08 10.1% 10.3%);pointer-events:none}.judgement-line{position:absolute;bottom:50px;left:-13px;right:-13px;height:3px;z-index:3;background:linear-gradient(90deg,#f4c66b00,#f4d590,#fff4cb,#f4d590,#f4c66b00);box-shadow:0 0 14px #ffdf96a0}.lane-keys{position:absolute;bottom:13px;left:0;right:0;z-index:4;display:grid;grid-template-columns:repeat(6,1fr);text-align:center;color:#d5ccd8aa;font:10px var(--mono);pointer-events:none}.note-layer{position:absolute;inset:0;z-index:2}.game-note{position:absolute;border-radius:6px;border:1px solid currentColor;box-shadow:0 0 15px color-mix(in srgb,currentColor 35%,transparent),inset 0 0 12px color-mix(in srgb,currentColor 12%,transparent);height:15px;transform:translateY(-50%);overflow:hidden}.game-note.tap{color:var(--cyan);background:#37e3ea72}.game-note.long{color:var(--coral);background:#ff626579;height:14px}.game-note.wide{color:var(--lime);background:#b4ef6267;height:21px}.game-note.offbeat{color:var(--violet);background:#a475f785}.game-note.waltz{color:var(--blue);background:#59aff177}.game-note.skill{color:var(--yellow);background:#ffe46c85}.game-note.waltz .segments{position:absolute;inset:0;display:grid;grid-template-columns:repeat(var(--segments),1fr)}.game-note.waltz .segments i{border-right:1px solid #071320aa}.game-note.waltz .segments i:last-child{border:0}.game-note.long .long-body{position:absolute;inset:0 0 0 0;opacity:.4}.combo-display{position:absolute;top:38%;left:50%;transform:translate(-50%,-50%);z-index:0;text-align:center;pointer-events:none;white-space:nowrap}.combo-display strong{display:block;font:500 44px var(--mono);color:#f4e9f5d9;text-shadow:0 2px 22px #fff5;line-height:1}.combo-display span{font:9px var(--mono);letter-spacing:.25em;color:#dfd3e8a8}.combo-display #judgement{font-weight:700;font-size:13px;letter-spacing:.2em;color:var(--gold2);height:22px;margin-top:9px;text-shadow:0 0 14px currentColor}.skill-callout{position:absolute;inset:0;pointer-events:none;z-index:4;opacity:0;transition:opacity .35s}.skill-callout.visible{opacity:1}.skill-copy{position:absolute;top:25%;left:max(calc((100% - 720px)/2),12px);width:205px;padding:13px 14px;border-left:2px solid var(--gold);background:linear-gradient(90deg,#130f19dc,#16121b55,transparent);animation:skill-in .45s ease-out}.skill-copy span{font:10px var(--mono);color:var(--gold2)}.skill-copy strong{display:block;font-family:serif;font-size:19px;color:#f1dfa8;margin-top:8px}.skill-copy p{font-size:12px;line-height:1.75;margin:8px 0;color:#eee5ee}.skill-copy small{font-family:serif;color:#cabbd1}.skill-callout img{position:absolute;right:max(calc((100% - 720px)/2),0px);top:0;height:100%;max-width:36%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 0 25px #d8b9ff2e);animation:skill-in .55s ease-out}.skill-callout.visible img{animation:skill-in .55s ease-out}.skill-callout:not(.visible) img,.skill-callout:not(.visible) .skill-copy{animation:skill-out .4s ease-in forwards}@keyframes skill-in{from{transform:translateX(35px);opacity:0}to{transform:translateX(0);opacity:1}}@keyframes skill-out{to{transform:translateX(28px);opacity:0}}.game-footer{height:53px;flex:0 0 53px;display:grid;grid-template-columns:1fr minmax(140px,360px) 1fr;align-items:end;padding-bottom:3px}.footer-rank b,.footer-combo-rank b{display:block;font:21px Georgia,serif;color:var(--gold2);line-height:1.1}.footer-combo-rank{text-align:right}.footer-progress{padding:0 18px 2px}.progress-track{height:4px;border-radius:8px;background:#ffffff26;overflow:hidden}.progress-track i{display:block;height:100%;width:0;background:var(--gold2)}.footer-progress span{display:block;text-align:center;color:#a69daa;font:9px var(--mono);margin-top:6px}.countin-layer,.game-dialog{position:absolute;inset:0;z-index:8;display:grid;place-items:center;background:#0d0b11b8;backdrop-filter:blur(8px)}.countin-card{text-align:center;width:min(420px,90vw);padding:28px 32px 26px;border:1px solid #76664e;border-radius:15px;background:linear-gradient(145deg,#29232d,#17141b);box-shadow:0 15px 80px #0009}.countin-card img{width:115px;height:115px;object-fit:cover;border-radius:8px;border:1px solid #6b5b47;margin:0 auto 18px;display:block;background:#211d25}.countin-card h1{font-size:21px;margin:8px 0 3px}.countin-card p{margin:0;color:#aaa0ac;font-size:12px}.countdown{font:52px Georgia,serif;color:var(--gold2);text-shadow:0 0 25px #d8b98579;margin:13px 0 2px}.countin-card>small{color:#8e8491;font-size:10px}.game-dialog-card{width:min(365px,92vw);padding:25px;border:1px solid #5c4e5e;border-radius:13px;background:linear-gradient(145deg,#2a2530,#19161d);box-shadow:0 20px 90px #000b;text-align:center}.game-dialog-card h2{margin:6px 0;font-family:serif;font-size:23px;color:#f2e5cf}.game-dialog-card p{color:#aaa0ad;font-size:11px;margin:5px 0 18px}.game-dialog-card .button{margin-top:7px}.result-card{width:min(420px,94vw)}.result-rank{font:54px Georgia,serif;color:var(--gold2);margin:4px 0 11px;text-shadow:0 0 25px #e7c7885e}.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#443b48;border:1px solid #443b48;border-radius:7px;overflow:hidden;margin-bottom:14px}.result-grid div{background:#211e26;padding:10px}.result-grid span{display:block;font:8px var(--mono);color:#928895}.result-grid b{display:block;font:13px var(--mono);color:#eee5ef;margin-top:4px}@media(max-width:1120px){.workspace{grid-template-columns:225px minmax(390px,1fr) 230px}.topbar{padding:0 14px;gap:14px}.brand{width:190px}.timeline-legend{gap:7px}.legend-help{display:none}.transport-shortcuts{display:none}.panel-section{padding-left:12px;padding-right:12px}}@media(max-width:900px){.app-shell{min-height:0;height:100vh}.workspace{grid-template-columns:200px minmax(420px,1fr)}.right-panel{display:none}.topbar{height:62px;flex-basis:62px}.brand{width:165px}.project-title{min-width:0}.project-title .eyebrow{display:none}.top-actions{gap:5px}.top-actions .quiet:nth-child(3),#import-json{display:none}.timeline-legend{overflow:hidden}.game-screen{padding:12px 14px 10px}.playfield-shell{width:min(430px,62vw)}}@media(max-width:650px){.workspace{display:block;position:relative}.left-panel,.right-panel{display:none}.editor-area{height:100%}.topbar{height:56px;flex-basis:56px;padding:0 10px}.brand{width:auto}.brand-mark{width:31px;height:31px}.brand strong{font-size:11px}.brand small{display:none}.project-title{display:none}.top-actions .quiet,.top-actions #import-json{display:none}.top-actions .button{height:31px;padding:0 8px;font-size:10px}.toolstrip{overflow-x:auto;padding:0 7px;gap:5px}.tool-button{width:43px;flex:0 0 43px}.select-label{font-size:0}.select-label select{font-size:10px}.timeline-legend{overflow:auto}.timeline-legend>span{flex:0 0 auto}.transport{gap:7px;padding:0 8px}.transport-buttons{gap:2px}.transport-btn{width:27px}.transport-time{width:81px}.transport-time strong{font-size:10px}.transport-time span{font-size:8px}.game-screen{padding:9px 6px}.game-hud{grid-template-columns:1fr auto 1fr;height:56px;flex-basis:56px}.hud-center span{font-size:10px}.hud-center small{font-size:8px}.hud-right{gap:8px}.hud-stat span{font-size:7px}.hud-stat b{font-size:10px}.life-wrap{width:min(132px,58vw);gap:4px;font-size:7px}.pause-button{width:27px;height:27px}.game-stage{align-items:stretch}.playfield-shell{width:64vw;min-width:250px;max-width:410px}.skill-copy{left:0;top:16%;width:145px;padding:8px;font-size:10px}.skill-copy strong{font-size:15px}.skill-copy p{font-size:10px}.skill-callout img{right:0;max-width:33%}.game-footer{grid-template-columns:.6fr 1.4fr .7fr;height:42px;flex-basis:42px}.footer-progress{padding:0 5px 2px}.footer-rank b,.footer-combo-rank b{font-size:17px}.footer-rank span,.footer-combo-rank span{font-size:7px}.footer-progress span{font-size:8px}.countin-card{padding:20px}.countin-card img{height:95px;width:95px}}
+:root{--mono:Consolas,'Courier New',monospace;--sans:'Yu Gothic UI','Meiryo',sans-serif}
+.empty-selection{text-align:center;color:#79717e;padding:42px 8px}.empty-selection span{font-size:24px;color:#9c8ba2}.empty-selection p{font-size:10px;line-height:1.8}.selected-type{display:flex;align-items:center;gap:7px;font-size:12px}.selected-type i{height:9px;width:9px;border-radius:50%;box-shadow:0 0 10px currentColor}.selected-type strong{flex:1}.inspector-content .field{margin-top:12px}.inspector-note{font-size:9px;line-height:1.65;color:#a49ba8;margin-top:10px;padding:8px;border-radius:5px;background:#26232b}.inspector-content select:disabled{opacity:.55}.toast{position:fixed;z-index:60;left:50%;bottom:25px;transform:translate(-50%,12px);opacity:0;transition:.18s;padding:10px 15px;border-radius:7px;border:1px solid #796847;background:#28232a;color:#f0d9ac;box-shadow:0 5px 28px #0009;font-size:11px;pointer-events:none}.toast.visible{opacity:1;transform:translate(-50%,0)}
+
+/* 引き継ぎ後の追加・修正 */
+.extra-tools{gap:6px;align-items:center;flex-wrap:wrap}
+.mini-check{font-size:11px;white-space:nowrap}
+#skill-portrait{height:100vh;max-height:100vh;object-fit:cover;object-position:center}
+.skill-copy{max-width:min(205px,24vw)}
+@media (max-width:900px){
+  .workspace{grid-template-columns:220px minmax(0,1fr)}
+  .right-panel{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));max-height:none}
+}
+@media (max-width:650px){
+  .workspace{grid-template-columns:minmax(0,1fr)}
+  .left-panel,.right-panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));max-height:none}
+  .editor-area{order:-1}
+  .skill-copy{max-width:34vw}
+}
+
+/* 2026-12-14 修正：16:9、スキル余白、ロング表示 */
+.game-overlay{display:flex;align-items:center;justify-content:center}
+.game-screen{width:min(100vw,177.778vh);height:min(100vh,56.25vw);max-width:none;flex:none}
+.playfield-shell{width:42%;min-width:0;max-width:none}
+.skill-callout{overflow:hidden}
+.skill-callout img,#skill-portrait{right:0;top:0;width:24%;max-width:24%;height:100%;max-height:100%;object-fit:cover;object-position:center}
+.skill-copy{left:2%;width:24%;max-width:24%;top:24%}
+.game-note.long-body{transform:none;border-radius:999px;background:linear-gradient(180deg,#ff8b91aa,#ff626566);border-color:#ffb3b8}
+.game-note.long:not(.long-body){border-radius:999px;background:#ff7c81}
+@media (max-width:900px){.playfield-shell{width:46%;min-width:0}.skill-copy{width:23%;max-width:23%}.skill-callout img,#skill-portrait{width:23%;max-width:23%}}
+@media (max-width:650px){.playfield-shell{width:50%;min-width:0}.skill-copy{left:1%;width:22%;max-width:22%}.skill-callout img,#skill-portrait{width:22%;max-width:22%}}
+.shortcuts-card{width:min(620px,92vw);max-height:88vh;overflow:auto}
+.shortcut-list{display:grid;gap:6px}
+.shortcut-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 10px;border:1px solid #ffffff14;border-radius:8px}
+.shortcut-key{min-width:120px;padding:7px 10px;border-radius:7px;border:1px solid #ffffff2a;background:#ffffff10;color:inherit;cursor:pointer}
+.shortcut-key.listening{border-color:var(--gold);color:var(--gold)}
+
+/* ノーツ色・小節線 */
+.game-note.tap{color:#2f7bff;background:#2f7bff88}
+.game-note.wide{color:#35e6ff;background:#35e6ff77}
+.game-note.long{color:#ff2e88;background:#ff2e8888}
+.game-note.wide-long{color:#ff9ec7;background:#ff9ec788}
+.game-note.offbeat{color:#bd8cff;background:#a475f785}
+.game-note.waltz{color:#00b35c;background:#00b35c88}
+.game-note.wide-waltz{color:#9dff2e;background:#9dff2e77}
+.game-note.skill{color:#ffe46c;background:#ffe46c85}
+.game-note.long-body{background:linear-gradient(180deg,color-mix(in srgb,currentColor 55%,transparent),color-mix(in srgb,currentColor 35%,transparent));border-color:currentColor}
+.bar-line{position:absolute;left:0;right:0;height:1px;background:#ffffff2e;pointer-events:none}
+.event-item{grid-template-columns:64px 1fr auto auto}
+.event-edit{padding:3px 8px;border-radius:6px;border:1px solid #ffffff2a;background:#ffffff10;color:inherit;cursor:pointer}
+
+/* ツール色・難易度・スマホ */
+.tool-button[data-tool="tap"]{color:#2f7bff}.tool-button[data-tool="long"]{color:#ff2e88}.tool-button[data-tool="wide"]{color:#35e6ff}.tool-button[data-tool="offbeat"]{color:#bd8cff}.tool-button[data-tool="waltz"]{color:#00b35c}.tool-button[data-tool="skill"]{color:#ffe46c}.tool-button[data-tool="wide-waltz"]{color:#9dff2e}.tool-button[data-tool="wide-long"]{color:#ff9ec7}
+.tool-button.active{border-color:currentColor;box-shadow:inset 0 -2px currentColor}
+.difficulty-badge{display:inline-block;margin-top:10px;padding:4px 14px;border:1px solid var(--gold);border-radius:999px;color:var(--gold2);font:700 12px var(--mono);letter-spacing:.18em}
+.mobile-bar{display:none}
+@media(max-width:900px){
+  .app-shell{height:auto;min-height:100dvh;overflow:visible}
+  .topbar{height:auto;flex-basis:auto;flex-wrap:wrap;padding:10px}
+  .top-actions{display:flex!important;overflow-x:auto;max-width:100%;padding-bottom:2px}
+  .top-actions .quiet,.top-actions #import-json{display:inline-flex!important;align-items:center;white-space:nowrap}
+  .mobile-bar{display:flex;gap:7px;overflow-x:auto;padding:9px 10px;background:#1b191f;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  .mobile-bar .button{white-space:nowrap;height:40px}
+  .workspace{display:block;overflow:visible}
+  .editor-area{height:72dvh;min-height:520px}
+  .left-panel,.right-panel{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));overflow:visible}
+  .sidebar{overflow:visible}
+  .toolstrip{overflow-x:auto}
+  .tool-button{flex:0 0 52px}
+}
+@media(max-width:650px){
+  .editor-area{height:68dvh;min-height:480px}
+  .left-panel,.right-panel{grid-template-columns:minmax(0,1fr)}
+  .game-screen{padding:6px}
+  .playfield-shell{width:56%}
+}
+.visually-hidden-file{position:absolute!important;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* スマホテストプレイ：レーン優先 */
+.game-overlay,.game-overlay *,.toolstrip,.timeline-wrap{
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;
+}
+.game-overlay{touch-action:none;overscroll-behavior:none}
+.playfield{touch-action:none}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .game-screen{width:100dvw;height:100dvh;padding:0}
+  .game-stage{position:absolute;inset:0}
+  .playfield-shell{width:min(76dvw,720px);height:100%}
+  .playfield{inset:0}
+  .judgement-line{bottom:42px}
+  .lane-keys{display:none}
+  .game-hud{
+    position:absolute;top:0;left:0;right:0;z-index:6;height:38px;flex:none;
+    padding:5px 7px;pointer-events:none;
+    background:linear-gradient(180deg,#0d0b11cc,transparent);
+  }
+  .pause-button{width:28px;height:28px;pointer-events:auto;font-size:10px}
+  .life-wrap{width:min(130px,34dvw);font-size:7px;gap:4px}
+  .hud-center{line-height:1.15;min-width:0}
+  .hud-center span{display:block;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hud-center small{font-size:7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hud-right{gap:9px}
+  .hud-stat span{font-size:6px}
+  .hud-stat b{font-size:10px}
+  .game-footer{
+    position:absolute;left:0;right:0;bottom:0;z-index:6;height:30px;flex:none;
+    padding:0 8px 4px;pointer-events:none;
+    background:linear-gradient(0deg,#0d0b11b8,transparent);
+  }
+  .footer-progress{display:none}
+  .footer-rank span,.footer-combo-rank span{font-size:6px}
+  .footer-rank b,.footer-combo-rank b{font-size:13px;line-height:1}
+  .combo-display{top:34%}
+  .combo-display strong{font-size:28px}
+  .combo-display span{font-size:7px}
+  .combo-display #judgement{font-size:10px;height:15px;margin-top:4px}
+  .skill-copy{left:1%;top:18%;width:11%;max-width:11%;padding:6px 5px}
+  .skill-copy span{font-size:7px}
+  .skill-copy strong{font-size:11px;margin-top:3px}
+  .skill-copy p{font-size:8px;line-height:1.45;margin:4px 0}
+  .skill-copy small{font-size:8px;line-height:1.4}
+  .skill-callout img,#skill-portrait{width:11%;max-width:11%}
+  .countin-card{width:min(340px,92dvw);padding:16px}
+  .countin-card img{width:72px;height:72px;margin-bottom:9px}
+  .countin-card h1{font-size:16px}
+  .countin-card p{font-size:10px}
+  .countdown{font-size:34px;margin:7px 0 0}
+  .difficulty-badge{font-size:10px;margin-top:6px;padding:3px 10px}
+}
+
+/* 奥行き表示：判定側の横幅はそのまま、奥を圧縮して遠くまで見せる */
+.playfield-shell{perspective:760px}
+.playfield-shell.perspective-on .playfield{
+  top:-58%;bottom:auto;height:158%;
+  transform:rotateX(38deg);transform-origin:50% 100%;
+}
+.playfield-shell.perspective-on .combo-display{top:30%}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .playfield-shell{perspective:620px}
+  .playfield-shell.perspective-on .playfield{top:-62%;height:162%;transform:rotateX(40deg)}
+}
+
+/* 奥行きを強め、スマホ横画面では判定ラインを上げる */
+.playfield-shell{perspective:640px}
+.playfield-shell.perspective-on .playfield{top:-82%;height:182%;transform:rotateX(47deg)}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .playfield-shell{perspective:540px}
+  .playfield-shell.perspective-on .playfield{top:-88%;height:188%;transform:rotateX(49deg)}
+  .judgement-line{bottom:78px}
+}
+
+/* 奥行きさらに強め、背景横線は判定ライン基準に揃える */
+.playfield::after{
+  background:repeating-linear-gradient(180deg,transparent 0 63px,#efd9ff10 63px 64px);
+  background-position:0 calc(100% - 50px);
+}
+.playfield-shell{perspective:500px}
+.playfield-shell.perspective-on .playfield{top:-118%;height:218%;transform:rotateX(56deg)}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .playfield::after{background-position:0 calc(100% - 78px)}
+  .playfield-shell{perspective:430px}
+  .playfield-shell.perspective-on .playfield{top:-126%;height:226%;transform:rotateX(58deg)}
+}
+
+/* 奥行き表示の上端を画面内に収める */
+.game-stage,.playfield-shell{overflow:visible}
+.playfield-shell{perspective:560px}
+.playfield-shell.perspective-on .playfield{top:-74%;height:174%;transform:rotateX(56deg)}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .playfield-shell{perspective:520px}
+  .playfield-shell.perspective-on .playfield{top:-70%;height:170%;transform:rotateX(58deg)}
+}
+
+/* 上端クリップ対策：内部の高さを伸ばし、投影後は画面内に収める */
+.playfield-shell{perspective:980px;perspective-origin:50% 72%}
+.playfield-shell.perspective-on .playfield{top:-168%;height:268%;transform:rotateX(60deg)}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .playfield-shell{perspective:900px;perspective-origin:50% 72%}
+  .playfield-shell.perspective-on .playfield{top:-178%;height:278%;transform:rotateX(61deg)}
+}
+
+/* 判定ラインを上げ、奥の表示範囲をさらに伸ばす */
+.playfield-shell{perspective:1500px;perspective-origin:50% 86%}
+.playfield-shell.perspective-on .playfield{top:-326%;height:426%;transform:rotateX(64deg)}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .playfield-shell{perspective:1400px;perspective-origin:50% 86%}
+  .playfield-shell.perspective-on .playfield{top:-336%;height:436%;transform:rotateX(65deg)}
+  .judgement-line{bottom:154px}
+  .playfield::after{background-position:0 calc(100% - 154px)}
+}
+
+/* 横画面の結果表示を画面内に収める */
+@media (max-height:500px) and (pointer:coarse){
+  .result-card{max-height:96dvh;overflow-y:auto;padding:12px 22px}
+  .result-card h2{font-size:30px;margin:2px 0 6px}
+  .result-grid{gap:6px}
+  .result-actions{margin-top:10px}
+}
+
+/* 軽量化：ノーツはtransformで動かす */
+.game-note,.bar-line{top:0;left:0;will-change:transform;contain:layout style}
+.bar-line{right:0}
+
+/* ノーツを太く、コンボを上へ、ゲーム中はページをスクロールさせない */
+body.game-open{overflow:hidden}
+.game-screen,.game-stage{overflow:hidden}
+.game-note{height:28px;border-width:2px;border-radius:8px}
+.game-note.long-body{border-radius:8px}
+.combo-display{top:16%}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .combo-display{top:20%}
+}
+
+/* コンボ位置の上書き漏れ修正、ノーツさらに太く、PCエディタは画面内に固定 */
+.playfield-shell.perspective-on .combo-display{top:14%}
+.game-note{height:52px}
+@media (min-width:901px){
+  html,body{overflow:hidden}
+  .app-shell{height:100dvh;min-height:0}
+  .workspace{grid-template-columns:258px minmax(0,1fr) 265px;min-height:0}
+}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .playfield-shell.perspective-on .combo-display{top:20%}
+}
+
+/* ワイドは厚く、ロングは角ばった可愛いショッキングピンクに */
+.game-note.wide,.game-note.wide-waltz{height:76px}
+.game-note.long{color:#ff1493;background:#ff1493;border-color:#ff7ac2}
+.game-note.long-body{border-radius:2px;background:linear-gradient(180deg,#ff4fa8cc,#ff149399);border-color:#ff7ac2}
+.game-note.wide-long{border-radius:2px}
+.game-note.long-tail{border-radius:2px}
+.game-note.wide-long.long-body{background:linear-gradient(180deg,#ffb7d4cc,#ff9ec799);border-color:#ffc7de}
+
+/* 全ノーツ同じ厚さ、ロング始点終点は角ばってショッキングピンク */
+.game-note,.game-note.wide,.game-note.wide-waltz,.game-note.long,.game-note.wide-long,.game-note.long-body,.game-note.long-tail{height:52px;border-radius:0}
+.game-note.long-body{height:auto}
+.game-note.long{color:#ff2e9a;background:#ff2e9a;border-color:#ff8ac6;box-shadow:0 0 14px #ff2e9a66}
+
+/* ロング始点終点の古い丸み・サーモン色指定を打ち消す */
+.game-note.long:not(.long-body){border-radius:0;color:#ff5fb0;background:#ff5fb0cc;border-color:#ff9ccc;box-shadow:0 0 12px #ff5fb055}
+.game-note.long.long-body{border-radius:0;background:linear-gradient(180deg,#ff8ac6aa,#ff5fb088);border-color:#ff9ccc}
+
+/* ワイドワルツにも三分割線 */
+.game-note.wide-waltz .segments{position:absolute;inset:0;display:grid;grid-template-columns:repeat(var(--segments),1fr)}
+.game-note.wide-waltz .segments i{border-right:2px solid #071320aa}
+.game-note.wide-waltz .segments i:last-child{border:0}
+#pause-volume{text-align:left;margin:8px 0}
+
+/* 軽量化：ノーツはCanvas描画、スマホでは影とぼかしを切る */
+.note-canvas{position:absolute;inset:0;display:block}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .game-note{box-shadow:none}
+  .game-bg,.game-jacket-bg{filter:none!important}
+  *{backdrop-filter:none!important}
+}
+
+/* スマホではコンボランクを右下へ */
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .game-footer{grid-template-columns:1fr 1fr}
+  .footer-combo-rank{justify-self:end;text-align:right}
+}
+
+/* 2026-12-15 修正分 */
+.life-track{background:#3a3342}
+.life-track div{background:linear-gradient(90deg,#8a6d4f,#d7b985,#f0dcb2)}
+.lane-keys{font-size:17px;font-weight:700;color:#f2e9d8;text-shadow:0 1px 4px #000,0 0 8px #000;bottom:8px}
+.skill-callout img,#skill-portrait{clip-path:polygon(0 0,100% 0,78% 100%,22% 100%)}
+.game-hud{position:relative;z-index:7;background:linear-gradient(180deg,#0d0b11d9,#0d0b1100);margin:-17px -22px 0;padding:17px 22px 18px}
+.game-footer{position:relative;z-index:7;background:linear-gradient(0deg,#0d0b11d9,#0d0b1100);margin:0 -22px -14px;padding:18px 22px 17px}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .game-hud{margin:0;padding:5px 8px 14px}
+  .game-footer{margin:0;padding:14px 8px 4px}
+  .skill-callout img,#skill-portrait{clip-path:polygon(0 0,100% 0,70% 100%,30% 100%)}
+}
+
+/* 2026-12-15 (21) 三角・スマホ下部・再開カウント */
+.resume-countdown{position:absolute;inset:0;z-index:9;display:grid;place-items:center;font:72px Georgia,serif;color:var(--gold2);text-shadow:0 0 30px #d8b98599;background:#0d0b1166;pointer-events:none}
+.skill-callout img,#skill-portrait{right:0;top:6%;height:94%;width:min(30vw,400px);max-width:none;object-fit:cover;object-position:center;clip-path:polygon(0 0,100% 0,84% 100%)}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .game-footer{position:absolute;left:0;right:0;bottom:0;top:auto}
+  .skill-callout img,#skill-portrait{width:27dvw;top:9%;height:91%;clip-path:polygon(0 0,100% 0,82% 100%)}
+}
+
+/* 2026-12-15 (22) 三角を画面右とレーンの斜めに沿わせる */
+.skill-callout img,#skill-portrait{
+  right:0;top:0;height:100%;width:38%;max-width:none;
+  object-fit:cover;object-position:50% 50%;
+  clip-path:polygon(0 0,100% 0,100% 100%,60% 100%);
+}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .skill-callout img,#skill-portrait{width:38dvw;top:0;height:100%;clip-path:polygon(0 0,100% 0,100% 100%,58% 100%)}
+}
+
+/* 2026-12-15 (23) 顔を右へ、スマホ三角をレーン角度へ */
+.skill-callout img,#skill-portrait{object-position:38% 50%}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .skill-callout img,#skill-portrait{width:34dvw;clip-path:polygon(0 0,100% 0,100% 100%,72% 100%)}
+}
+
+/* 2026-12-15 (24) スマホ三角の角度をレーンに合わせ、顔をさらに右へ */
+.skill-callout img,#skill-portrait{object-position:25% 50%}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  .skill-callout img,#skill-portrait{clip-path:polygon(6% 0,100% 0,100% 100%,65% 100%)}
+}
+
+/* ベータ: 固定横線なし・譜面作者・プレイ専用 */
+.playfield::after{display:none!important}
+.countin-chart-author{font-size:10px;color:#9b8fa3;margin-top:6px;letter-spacing:.08em}
+body.play-only .app-shell{display:none}
+.game-stage{touch-action:none}
+
+/* チュートリアル字幕（お手本／実践中）。スマホでは奥のノーツを隠さないよう小さく半透明に */
+#tutorial-caption{position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:40;text-align:center;padding:8px 26px 10px;border-radius:999px;background:rgba(13,11,18,.82);border:2px solid #d7b985;color:#f4ead2;pointer-events:none;max-width:min(92vw,760px);box-shadow:0 6px 24px rgba(0,0,0,.5)}
+#tutorial-caption-phase{font-size:11px;letter-spacing:.35em;color:#cbb98f}
+#tutorial-caption-text{font-size:clamp(16px,3.4vw,26px);font-family:serif;line-height:1.25}
+#tutorial-caption-progress{font-size:13px;color:#cbb98f;letter-spacing:.2em}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  #tutorial-caption{top:3px;padding:3px 14px 4px;border-width:1px;border-radius:16px;max-width:76vw;background:rgba(13,11,18,.48);box-shadow:0 2px 10px rgba(0,0,0,.35);text-shadow:0 1px 3px #000,0 0 6px #000}
+  #tutorial-caption-phase{display:inline;font-size:8px;letter-spacing:.18em;margin-right:8px}
+  #tutorial-caption-text{display:inline;font-size:13px;line-height:1.25}
+  #tutorial-caption-progress{display:inline;font-size:10px;letter-spacing:.08em;margin-left:8px}
+}
+
+/* スマホ横画面：結果・一時休演カードがはみ出しても詰まないようにする。
+   以前は .game-overlay の touch-action:none が、カード側の overflow-y:auto より優先されて
+   スクロール自体ができなかった。ダイアログ自体をスクローラーにして pan-y を許可する。 */
+.game-dialog{
+  display:flex;overflow-y:auto;overflow-x:hidden;
+  touch-action:pan-y;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;
+  padding:10px;box-sizing:border-box;
+}
+.game-dialog-card{margin:auto;flex:0 0 auto;touch-action:pan-y;max-height:none}
+.game-dialog-card .button{touch-action:pan-y}
+@media (max-width:900px), (max-height:560px) and (pointer:coarse){
+  .result-card{width:min(560px,96vw);padding:10px 18px 12px}
+  .result-card h2{font-size:24px;margin:0}
+  .result-rank{font-size:36px;line-height:1.1;margin:0 0 6px}
+  .result-grid{grid-template-columns:repeat(3,1fr);gap:1px;margin-bottom:8px}
+  .result-grid div{padding:6px 8px}
+  .result-grid div:last-child{grid-column:1/-1}
+  .result-grid b{font-size:12px;margin-top:2px}
+  .game-dialog-card .button{height:34px;margin-top:6px}
+  #pause-dialog .game-dialog-card{padding:14px 20px}
+  #pause-dialog .game-dialog-card h2{font-size:20px;margin:2px 0}
+  #pause-dialog .game-dialog-card p{margin:2px 0 10px}
+}
+
+/* 「タッチ／キーで公演開始」画面。スマホでは上にスワイプしてブラウザ表示を消せるよう、
+   控えめな金色の矢印と案内を出す（タッチ端末だけ）。 */
+.start-tap-overlay{
+  position:fixed;inset:0;z-index:99;display:grid;place-items:center;
+  background:#0d0b11e6;color:#f2e5cf;font-family:serif;text-align:center;cursor:pointer;
+  touch-action:pan-y;padding:20px;box-sizing:border-box;
+}
+.start-tap-title{font-size:22px;margin-bottom:10px}
+.start-tap-sub{font-size:14px;color:#cbb;letter-spacing:.08em}
+.start-swipe-hint{display:none}
+@media (pointer:coarse){
+  .start-swipe-hint{
+    display:flex;flex-direction:column;align-items:center;gap:7px;margin-top:34px;
+    color:#b7a37e;font-size:11px;letter-spacing:.14em;line-height:1.7;
+  }
+  .start-swipe-arrow{position:relative;width:18px;height:26px}
+  .start-swipe-arrow i{
+    position:absolute;left:50%;width:11px;height:11px;margin-left:-6px;
+    border-top:1.5px solid #d7b985;border-right:1.5px solid #d7b985;
+    transform:rotate(-45deg);opacity:0;animation:start-swipe-rise 2.2s ease-in-out infinite;
+  }
+  .start-swipe-arrow i:nth-child(1){top:12px}
+  .start-swipe-arrow i:nth-child(2){top:3px;animation-delay:.28s}
+}
+@keyframes start-swipe-rise{
+  0%{transform:translateY(7px) rotate(-45deg);opacity:0}
+  35%{opacity:.85}
+  70%{transform:translateY(-5px) rotate(-45deg);opacity:0}
+  100%{transform:translateY(-5px) rotate(-45deg);opacity:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .start-swipe-arrow i{animation:none;opacity:.7}
+}
+/* 開始画面の間はページ自体をスクロール可能にして、スワイプでブラウザ表示を消せるようにする
+   （横幅901px以上のスマホ横画面でも html,body の overflow:hidden に潰されないように） */
+html.start-overlay-open,html.start-overlay-open body{overflow:visible}
+
+/* 判定ラインより下のタッチも判定する：装飾レイヤーは全て素通し（ポーズボタンだけ押せる）。
+   フッター（TECH/COMBO RANK）や判定ライン・キー表示が下部を覆っても入力を止めない。 */
+.game-backdrop,.game-vignette,.game-hud,.game-footer,.skill-callout,.combo-display,
+.judgement-line,.lane-keys,.note-layer,.note-canvas{pointer-events:none!important}
+.game-hud .pause-button{pointer-events:auto!important}
+@media (max-width:900px), (max-height:500px) and (pointer:coarse){
+  /* 固定配置のまま画面下端がSafariのバー／ホームインジケータの下に潜ると、
+     判定ラインより下の帯がブラウザ側に取られてタッチが届かない。
+     動的ビューポート高に合わせて、帯全体を表示領域内に収める。 */
+  .game-overlay{height:100dvh}
+  .game-screen{height:100%}
+}

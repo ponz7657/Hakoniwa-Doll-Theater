@@ -1,0 +1,194 @@
+:root{color-scheme:dark;--bg:#141218;--panel:#1e1b23;--panel2:#26222e;--line:#3d3646;--muted:#a79caa;--text:#f3edf4;--gold:#d7b985;--gold2:#f0d5a2;--mono:'DM Mono',ui-monospace,monospace;--sans:'DM Sans','Noto Sans JP',sans-serif;--serif:Georgia,'Hiragino Mincho ProN','Yu Mincho',serif}
+*{box-sizing:border-box}
+html,body{min-height:calc(100lvh + 1px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+button,input,select{font:inherit}
+button{color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.hidden{display:none!important}
+.visually-hidden{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.backdrop{position:fixed;inset:0;background:radial-gradient(ellipse 90% 70% at 50% -10%,#3a2f47 0,transparent 60%),radial-gradient(ellipse 70% 55% at 50% 115%,#2b2136 0,transparent 65%),linear-gradient(180deg,#19161f,#100e13);z-index:0}
+.backdrop::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 119px,#ffffff05 119px 120px);pointer-events:none}
+.screen{position:relative;z-index:1;height:100dvh;height:100lvh;display:none;flex-direction:column}
+.screen.active{display:flex}
+.eyebrow{font:10px var(--mono);letter-spacing:.28em;color:var(--gold);margin:0}
+.btn{min-height:36px;padding:0 16px;border:1px solid #554a61;border-radius:8px;background:#28242f;color:#e6deea;transition:.18s}
+.btn:hover{border-color:#8a7a99;background:#332d3d}
+.btn.primary{background:linear-gradient(135deg,#d3ba8a,#a8895c);border-color:#e2cb9e;color:#211b16;font-weight:700}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.quiet{background:transparent}
+.corner-btn{position:absolute;right:16px;bottom:14px;min-height:34px;padding:0 14px;border:1px solid #554a61;border-radius:999px;background:#1e1a26d9;color:var(--gold2);font-size:12px;letter-spacing:.08em;z-index:5}
+.corner-btn:hover{border-color:var(--gold)}
+
+/* タイトル */
+#screen-title{align-items:center;justify-content:center}
+.title-inner{text-align:center;padding:24px;cursor:pointer}
+.title-rule{display:flex;align-items:center;gap:14px;justify-content:center;color:var(--gold);font-size:10px;margin-bottom:26px}
+.title-rule span{display:block;width:min(150px,26vw);height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.title-rule span:last-child{background:linear-gradient(90deg,var(--gold),transparent)}
+.title-eyebrow{font:13px var(--mono);letter-spacing:.55em;text-indent:.55em;color:var(--gold2);margin:0 0 14px}
+.title-main{font-family:var(--serif);font-weight:400;font-size:clamp(42px,9vw,92px);line-height:1.12;letter-spacing:.04em;margin:0;color:#f6eeda;text-shadow:0 4px 40px #d7b98533}
+.title-reading{margin:18px 0 0;color:var(--muted);letter-spacing:.42em;text-indent:.42em;font-size:clamp(11px,1.8vw,14px)}
+.title-version{display:inline-block;margin:30px 0 0;padding:7px 22px;border:1px solid #6d5b3f;border-radius:999px;color:var(--gold2);letter-spacing:.18em;font-size:13px;background:#241e18aa}
+.title-touch{margin:44px 0 0;color:#cfc4d6;letter-spacing:.24em;font-size:13px;animation:touch-pulse 2.4s ease-in-out infinite}
+@keyframes touch-pulse{0%,100%{opacity:.45}50%{opacity:1}}
+
+/* バー */
+.bar{flex:0 0 auto;display:flex;align-items:center;gap:16px;padding:12px 18px;border-bottom:1px solid var(--line);background:#1b1821cc;backdrop-filter:blur(6px)}
+.brand{display:flex;align-items:center;gap:11px;margin-right:auto}
+.brand-mark{width:34px;height:34px;border:1px solid #a99169;border-radius:10px;display:grid;place-items:center;color:var(--gold2);font-family:var(--serif);background:linear-gradient(145deg,#453a43,#211e28)}
+.brand strong{display:block;letter-spacing:.06em}
+.brand small{display:block;font:8px var(--mono);letter-spacing:.26em;color:var(--gold)}
+.bar-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.bar-spacer{width:90px}
+
+/* 曲選択 */
+.controls{flex:0 0 auto;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;padding:10px 18px;border-bottom:1px solid #2e2836;background:#17141cd9}
+.control-group{display:flex;align-items:center;gap:9px}
+.control-label{font-size:11px;color:var(--muted);letter-spacing:.12em;white-space:nowrap}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{min-height:30px;padding:0 12px;border-radius:999px;border:1px solid #4c4359;background:#221e2a;color:#c9bfd2;font-size:11px;letter-spacing:.08em}
+.chip.on{border-color:var(--gold);color:#211b16;background:linear-gradient(135deg,#d3ba8a,#b29468);font-weight:700}
+select{min-height:32px;border-radius:7px;border:1px solid #4c4359;background:#24202d;color:var(--text);padding:0 8px}
+.select-main{flex:1;min-height:0;display:flex;align-items:stretch;gap:6px;padding:14px 10px 54px}
+.nav-arrow{flex:0 0 44px;border:1px solid transparent;background:transparent;color:var(--gold2);font-size:44px;font-family:var(--serif);border-radius:12px}
+.nav-arrow:hover{border-color:var(--line);background:#ffffff08}
+.song-stage{flex:1;min-width:0;display:grid;grid-template-columns:minmax(300px,1.15fr) minmax(220px,.85fr);gap:18px;align-items:stretch}
+.song-card{border:1px solid #554a61;border-radius:16px;background:linear-gradient(150deg,#292233,#1b1822 65%);padding:20px 22px;display:flex;flex-direction:row;align-items:stretch;text-align:center;box-shadow:0 18px 60px #0009;overflow:hidden}
+.card-left{flex:1.05 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-right:18px}
+.card-right{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:1px solid #554a6155;padding-left:18px}
+.song-source{margin:0;font:9px var(--mono);letter-spacing:.24em;color:var(--gold)}
+.song-card h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4.4vw,44px);margin:12px 0 4px;line-height:1.25;overflow-wrap:anywhere}
+.song-artist{margin:0;color:#d8cde0;font-size:15px}
+.song-chart-author{margin:6px 0 0;color:var(--muted);font-size:11px;letter-spacing:.06em}
+.difficulty-row{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin:0 0 8px}
+.difficulty-btn{min-height:36px;padding:0 14px;border-radius:8px;border:1px solid #4c4359;background:#211c2a;color:#c9bfd2;font:11px var(--mono);letter-spacing:.1em}
+.difficulty-btn.selected{border-color:var(--gold);color:var(--gold2);background:#3a2f22;box-shadow:inset 0 0 0 1px var(--gold)}
+.song-level{margin:2px 0 0;font-family:var(--serif);font-size:20px;color:var(--gold2);letter-spacing:.08em}
+.record{margin-top:14px;min-height:44px;width:100%;max-width:none;border:1px solid #3a3346;border-radius:10px;background:#17141e;padding:9px 12px;font-size:12px;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap}
+.record b{color:var(--text);font-family:var(--mono);font-weight:400}
+.record .record-rank{font-family:var(--serif);font-size:20px;color:var(--gold2)}
+.play-btn{margin-top:18px;width:100%;min-width:0;max-width:300px;min-height:50px;font-size:16px;letter-spacing:.24em;text-indent:.24em;border-radius:12px}
+.play-btn:disabled{opacity:.4;cursor:not-allowed}
+.keys-hint{margin:14px 0 0;color:#7e7488;font-size:11px;letter-spacing:.1em}
+.song-list-wrap{min-height:0;display:flex;flex-direction:column;gap:10px}
+.song-list{flex:1;min-height:0;overflow-y:auto;margin:0;padding:4px;list-style:none;display:flex;flex-direction:column;gap:7px}
+.song-item{width:100%;text-align:left;border:1px solid #383043;border-radius:11px;background:#201c29;padding:11px 14px;display:flex;align-items:baseline;gap:12px}
+.song-item:hover{border-color:#6a5c7d}
+.song-item.selected{border-color:var(--gold);background:#2d2535}
+.song-item .item-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
+.song-item .item-artist{color:var(--muted);font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:38%}
+.song-item .item-diffs{font:9px var(--mono);color:var(--gold);letter-spacing:.08em;white-space:nowrap}
+.record-note{margin:0;color:#7e7488;font-size:10.5px;line-height:1.7}
+.empty-message{color:var(--muted);text-align:center;padding:26px 10px;line-height:1.9;font-size:13px}
+
+/* パネル・設定 */
+.panel{flex:1;min-height:0;overflow-y:auto;width:min(640px,100%);margin:0 auto;padding:26px 20px 60px}
+.center-panel{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px}
+.center-panel h2{font-family:var(--serif);font-weight:400;margin:0}
+.placeholder-title{font-family:var(--serif);font-size:24px;color:var(--gold2);margin:0}
+.field{padding:18px 0;border-bottom:1px solid #2e2836}
+.field>label{display:block;font-size:13px;letter-spacing:.06em;margin-bottom:10px}
+.field-value{color:var(--gold2);font-family:var(--mono);margin-left:8px}
+.field-row{display:flex;gap:10px;align-items:center}
+.field-row input[type=number],.field-row input[type=text]{flex:1;min-width:0;min-height:38px;border-radius:8px;border:1px solid #4c4359;background:#211c2a;color:var(--text);padding:0 12px}
+.field input[type=range]{width:100%;accent-color:var(--gold)}
+.field-note{margin:9px 0 0;color:var(--muted);font-size:11.5px;line-height:1.75}
+.code-field{margin-top:26px}
+.error-list{margin:6px 0;padding-left:20px;text-align:left;color:#e8c9c9;line-height:1.9;font-size:13px}
+
+/* モーダル・トースト */
+.modal-backdrop{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:18px;background:#0b0a0fd9;backdrop-filter:blur(6px)}
+.modal-card{width:min(520px,100%);max-height:88dvh;overflow-y:auto;border:1px solid #5c4e66;border-radius:16px;background:linear-gradient(150deg,#2b2434,#1d1a24);padding:28px;box-shadow:0 24px 90px #000c;text-align:center}
+.modal-card h2{font-family:var(--serif);font-weight:400;margin:10px 0 14px}
+.help-body{text-align:left;line-height:1.95;font-size:13.5px;color:#ded4e4}
+.help-body p{margin:0 0 13px}
+.modal-card .btn.primary{min-width:180px;min-height:44px;margin-top:8px}
+.modal-actions.vertical{display:flex;flex-direction:column;gap:9px;margin-top:18px}
+.modal-actions.vertical .btn{min-height:44px;margin:0}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:30;margin:0;padding:11px 20px;border:1px solid #6d5b3f;border-radius:999px;background:#241e2bdF;color:var(--gold2);font-size:13px;box-shadow:0 12px 40px #000a;max-width:92vw;text-align:center}
+
+@media (max-width:900px){
+  .bar{padding:8px 12px;gap:10px}
+  .brand-mark{width:29px;height:29px}
+  .btn{min-height:32px;padding:0 11px;font-size:12px}
+  .controls{padding:7px 12px;gap:7px 16px}
+  .chip{min-height:27px;padding:0 9px;font-size:10px}
+  .select-main{padding:9px 2px 46px;gap:0}
+  .nav-arrow{flex-basis:34px;font-size:34px}
+  .song-stage{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:10px}
+  .song-card{padding:14px 12px;border-radius:13px}
+  .song-card h2{font-size:clamp(20px,4.6vw,30px)}
+  .song-artist{font-size:12px}
+  .difficulty-row{margin:13px 0 5px;gap:5px}
+  .difficulty-btn{min-height:31px;padding:0 9px;font-size:10px}
+  .song-level{font-size:16px}
+  .record{margin-top:10px;min-height:36px;padding:6px 8px;font-size:11px;gap:10px}
+  .play-btn{margin-top:12px;min-height:43px;font-size:14px}
+  .keys-hint{display:none}
+  .song-item{padding:8px 10px;gap:8px}
+  .song-item .item-title{font-size:12px}
+  .song-item .item-artist{display:none}
+  .record-note{font-size:9.5px}
+  .corner-btn{right:10px;bottom:9px;min-height:30px;font-size:11px}
+  .panel{padding:16px 16px 44px}
+  .modal-card{padding:21px}
+}
+@media (max-width:560px){
+  .song-stage{grid-template-columns:minmax(0,1fr)}
+  .song-list-wrap{display:none}
+  .title-main{font-size:clamp(36px,11vw,54px)}
+}
+
+/* ベータ修正分 */
+.diamond{display:block;width:7px;height:7px;border:1px solid var(--gold);transform:rotate(45deg)}
+.brand-home{background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.brand-text{display:block}
+.btn.danger{border-color:#8a5560;color:#e8b7be;background:#2c1e24}
+.btn.danger:hover{border-color:#b07682;background:#38242c}
+#delete-user-song{margin-top:12px;min-height:34px;font-size:12px}
+.song-cover{width:min(248px,38dvh,100%);aspect-ratio:1;object-fit:cover;border-radius:12px;border:1px solid #6b5a78;outline:1px solid #c9a86a33;outline-offset:5px;box-shadow:0 14px 44px #000a;margin-top:12px;flex:none}
+@media (max-height:520px){.song-card{padding:10px 12px}.card-left{padding-right:12px}.card-right{padding-left:12px}.song-cover{width:min(118px,32dvh,100%);margin-top:5px}.song-card h2{font-size:clamp(17px,3.4vw,24px);margin:6px 0 1px}.song-artist{font-size:11px}.song-chart-author{margin-top:3px;font-size:10px}.difficulty-row{margin:0 0 4px}.song-level{font-size:15px}.record{margin-top:7px;min-height:32px}.play-btn{margin-top:9px;min-height:40px}#delete-user-song{margin-top:7px;min-height:30px}#reset-record{margin-top:7px;min-height:30px;font-size:11px}}
+.calibration-readout{height:104px;border:1px solid #403a45;border-radius:10px;margin-top:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#17141e;text-align:center;padding:10px}
+.calibration-readout strong{color:var(--gold2);font-size:16px}
+.calibration-readout span{color:var(--muted);font-size:11px;line-height:1.7}
+.calibration-progress{height:4px;background:#39333d;border-radius:5px;margin-top:12px;overflow:hidden}
+.calibration-progress div{height:100%;width:0;background:linear-gradient(90deg,var(--gold),#f0d5a2);transition:width .2s}
+
+#reset-record{margin-top:10px;min-height:34px;font-size:12px}
+
+/* 難易度切替でボタンが動かないよう、各欄の高さを固定した上で右カラムは中央寄せ */
+.card-right{justify-content:center;padding-top:0}
+.difficulty-row{width:100%;min-height:36px;align-content:flex-start;flex:none}
+.song-level{height:28px;line-height:28px;flex:none;white-space:nowrap}
+.record{height:54px;min-height:54px;flex:none;align-content:center;row-gap:4px;line-height:1.2;overflow:hidden}
+.record>*{flex:none;white-space:nowrap}
+.record .record-rank{line-height:1}
+.keys-hint{margin-top:14px;padding-top:0;flex:none}
+/* 削除／リセットは出入りしても高さが変わらないよう、1行分の場所を常に確保する */
+.card-sub-actions{display:flex;gap:8px;width:100%;max-width:300px;height:34px;margin-top:12px;flex:none}
+.card-sub-actions .btn{flex:1 1 0;min-width:0;margin-top:0;min-height:34px;padding:0 6px;font-size:12px;white-space:nowrap}
+#delete-user-song,#reset-record{margin-top:0}
+#delete-user-song.hidden,#reset-record.hidden{display:block!important;visibility:hidden;pointer-events:none}
+.song-source{min-height:1.2em}
+.song-artist{min-height:1.4em}
+.song-chart-author{min-height:1.4em}
+@media (max-width:900px){
+  .difficulty-row{min-height:31px;margin-top:0}
+  .song-level{height:22px;line-height:22px}
+  .record{height:50px;min-height:50px;column-gap:8px}
+  .card-sub-actions{height:32px;margin-top:10px}
+  .card-sub-actions .btn{min-height:32px;font-size:11px}
+}
+@media (max-height:520px){
+  .song-level{height:20px;line-height:20px}
+  .record{height:44px;min-height:44px;padding-top:4px;padding-bottom:4px}
+  .record .record-rank{font-size:16px}
+  .play-btn{margin-top:7px}
+  .card-sub-actions{height:30px;margin-top:7px}
+  .card-sub-actions .btn{min-height:30px;font-size:11px}
+}
+
+/* 公式／USERの出所タグ（同名曲が並んでも見分けられるように） */
+.song-item .item-source{flex:none;font:9px var(--mono);letter-spacing:.1em;color:var(--muted);border:1px solid #4c4359;border-radius:999px;padding:2px 7px}
+.song-item .item-source.user{color:#211b16;background:linear-gradient(135deg,#d3ba8a,#b29468);border-color:var(--gold);font-weight:700}
